@@ -1,26 +1,26 @@
-# Lauf-Report 2026-12-03
+# Lauf-Report 2026-12-04
 
-Erstellt: 2026-12-03T06:24:17+00:00
+Erstellt: 2026-12-04T14:26:13+00:00
 
 ## Zusammenfassung
 
 | Kennzahl | Wert |
 | --- | ---: |
 | Quellen gesamt | 28 |
-| Quellen mit Treffer | 21 |
+| Quellen mit Treffer | 22 |
 | Quellen durch robots.txt uebersprungen | 0 |
-| Quellen ohne Treffer | 7 |
-| Rohtreffer | 313 |
-| Angebote nach Dedupe | 203 |
-| Angebote im Ergebnis | 203 |
-| davon stale | 42 |
-| Laufzeit (s) | 128.3 |
+| Quellen ohne Treffer | 6 |
+| Rohtreffer | 322 |
+| Angebote nach Dedupe | 206 |
+| Angebote im Ergebnis | 206 |
+| davon stale | 46 |
+| Laufzeit (s) | 129.2 |
 
 ### Extraktionsstufen
 
 | Stufe | Angebote |
 | --- | ---: |
-| Stufe 2 | 203 |
+| Stufe 2 | 206 |
 
 ### Welche Quelle lief auf welcher Stufe
 
@@ -29,7 +29,7 @@ Erstellt: 2026-12-03T06:24:17+00:00
 | weltsparen.de | 2 | css_heuristik | 11 |  |
 | check24.de | 2 | css_heuristik | 4 |  |
 | biallo.de | 2 | css_heuristik | 6 |  |
-| finanzfluss.de | 2 | css_heuristik | 15 |  |
+| finanzfluss.de | 2 | css_heuristik | 14 |  |
 | durchblicker.at | 2 | css_heuristik | 2 |  |
 | bankenrechner.at | - | - | 0 | S1/json_endpoint: kein json_endpoint in sources.yaml; S1/jsonld: kein <script type=application/ld+json> gefund |
 | spaarrente.nl | 2 | css_heuristik | 49 |  |
@@ -47,10 +47,10 @@ Erstellt: 2026-12-03T06:24:17+00:00
 | traderepublic.com | - | - | 0 | S1/json_endpoint: kein json_endpoint in sources.yaml; S1/jsonld: kein <script type=application/ld+json> gefund |
 | santander.de | - | - | 0 | HTTP 404 |
 | openbank.de | 2 | css_heuristik | 2 |  |
-| klarna.com | - | - | 0 | S1/json_endpoint: HTTP 202; S1/jsonld: kein <script type=application/ld+json> gefunden; S2/css_konfiguriert: c |
+| klarna.com | 2 | css_heuristik | 8 |  |
 | tagesgeld.info | 2 | css_heuristik | 25 |  |
 | tagesgeldvergleich.com | 2 | css_heuristik | 10 |  |
-| verivox.de | 2 | css_heuristik | 16 |  |
+| verivox.de | 2 | css_heuristik | 18 |  |
 | finanztip.de | 2 | css_heuristik | 10 |  |
 | spaarrente.nl | 2 | css_heuristik | 49 |  |
 | compricer.se | 2 | css_heuristik | 46 |  |
@@ -61,14 +61,13 @@ Erstellt: 2026-12-03T06:24:17+00:00
 Uebernommene Vortagseintraege durchlaufen dieselben Qualitaetsfilter
 wie frische Treffer. Was dabei aufgefallen ist:
 
-* Land-Dopplungen im Altbestand aufgeloest: 4 Eintraege verschmolzen
+* Land-Dopplungen im Altbestand aufgeloest: 3 Eintraege verschmolzen
 
-## Weit ueber EZB-Landesdurchschnitt - Flag 'pruefen' (28)
+## Weit ueber EZB-Landesdurchschnitt - Flag 'pruefen' (27)
 
-- **Opel Bank** (DE): 3.95 % vs. EZB 0.54 % (+3.41 pp)
+- **Joe Broker (Targobank)** (DE): 4.2 % vs. EZB 0.54 % (+3.66 pp)
 - **GEFA Bank** (DE): 3.9 % vs. EZB 0.54 % (+3.36 pp)
 - **pbb direkt** (DE): 3.8 % vs. EZB 0.54 % (+3.26 pp)
-- **HVB** (DE): 3.76 % vs. EZB 0.54 % (+3.22 pp)
 - **comdirect** (DE): 3.76 % vs. EZB 0.54 % (+3.22 pp)
 - **Comdirect-Bank** (DE): 3.75 % vs. EZB 0.54 % (+3.21 pp)
 - **Commerzbank** (DE): 3.75 % vs. EZB 0.54 % (+3.21 pp)
@@ -79,7 +78,6 @@ wie frische Treffer. Was dabei aufgefallen ist:
 - **SIGNAL IDUNA** (DE): 3.61 % vs. EZB 0.54 % (+3.07 pp)
 - **MyInvestor** (ES): 3.25 % vs. EZB 0.17 % (+3.08 pp)
 - **Raisin RenteBoost** (NL): 3.3 % vs. EZB 0.15 % (+3.15 pp)
-- **Joe Broker (Targobank)** (DE): 4.2 % vs. EZB 0.54 % (+3.66 pp)
 - **Crédit Agricole** (DE): 4.1 % vs. EZB 0.54 % (+3.56 pp)
 - **CA Savings (Crédit Agricole)** (FR): 4.1 % vs. EZB 0.05 % (+4.05 pp)
 - **Distingo** (DE): 3.95 % vs. EZB 0.54 % (+3.41 pp)
@@ -89,69 +87,69 @@ wie frische Treffer. Was dabei aufgefallen ist:
 - **Openbank** (DE): 4.0 % vs. EZB 0.54 % (+3.46 pp)
 - **Hamburg Direct Bank** (DE): 3.81 % vs. EZB 0.54 % (+3.27 pp)
 - **Openbank** (ES): 4.0 % vs. EZB 0.17 % (+3.83 pp)
+- **Bank11** (DE): 4.11 % vs. EZB 0.54 % (+3.57 pp)
 - **Postbank** (DE): 3.75 % vs. EZB 0.54 % (+3.21 pp)
 - **Revolut** (DE): 4.25 % vs. EZB 0.54 % (+3.71 pp)
 - **ING** (DE): 4.0 % vs. EZB 0.54 % (+3.46 pp)
 - **XTB Broker** (DE): 4.5 % vs. EZB 0.54 % (+3.96 pp)
 
-## Heute nicht gefunden - als stale behalten (44)
+## Heute nicht gefunden - als stale behalten (46)
 
-- **Skok z** (PL), stale seit 2026-11-25 (8 Tage)
-- **VeloBank daje** (PL), stale seit 2026-11-20 (13 Tage)
-- **Erste płaci** (PL), stale seit 2026-11-30 (3 Tage)
-- **Cronbank** (DE), stale seit 2026-11-20 (13 Tage)
-- **SWK Bank** (DE), stale seit 2026-11-24 (9 Tage)
-- **Brocc Finance 0,05** (SE), stale seit 2026-11-30 (3 Tage)
-- **J&T Direktbank** (CZ), stale seit 2026-11-24 (9 Tage)
-- **Volkswagen Bank** (DE), stale seit 2026-11-30 (3 Tage)
-- **Saldo Bank 2,80** (SE), stale seit 2026-11-30 (3 Tage)
-- **Multitude Bank 2,60** (SE), stale seit 2026-11-30 (3 Tage)
-- **RiverBank** (LU), stale seit 2026-11-24 (9 Tage)
-- **Ikano Bank 1,40** (SE), stale seit 2026-11-30 (3 Tage)
-- **Northmill Bank 2,46** (SE), stale seit 2026-11-30 (3 Tage)
-- **Multitude Bank 2,60** (MT), stale seit 2026-11-30 (3 Tage)
-- **Raisin** (NL), stale seit 2026-11-21 (12 Tage)
-- **Nordax Bank 1,80** (SE), stale seit 2026-11-30 (3 Tage)
-- **Bluestep Bank 0,45** (SE), stale seit 2026-11-30 (3 Tage)
-- **Bankaktiebolaget Nordiska 2,10** (SE), stale seit 2026-11-30 (3 Tage)
-- **MIEDŹ** (PL), stale seit 2026-11-23 (10 Tage)
-- **JAK Medlemsbank 1,50** (SE), stale seit 2026-11-30 (3 Tage)
-- **Svea Bank 2,00** (SE), stale seit 2026-11-30 (3 Tage)
-- **Brixo** (SE), stale seit 2026-11-20 (13 Tage)
-- **Aros Kapital 2,25** (SE), stale seit 2026-11-30 (3 Tage)
-- **ROPA** (PL), stale seit 2026-11-23 (10 Tage)
-- **Serafim Finans 2,50** (SE), stale seit 2026-11-30 (3 Tage)
-- **Resurs Bank 2,35** (SE), stale seit 2026-11-22 (11 Tage)
-- **Heder Bank** (NO), stale seit 2026-12-02 (1 Tage)
-- **Imprebanca** (NL), stale seit 2026-12-02 (1 Tage)
-- **Carrefour Banque** (FR), stale seit 2026-12-02 (1 Tage)
-- **Instabank ASA** (NO), stale seit 2026-11-22 (11 Tage)
-- **Bank Norwegian 1,75** (SE), stale seit 2026-11-24 (9 Tage)
-- **Trade Republic** (NL), stale seit 2026-12-02 (1 Tage)
-- **Collector Bank** (NL), stale seit 2026-11-29 (4 Tage)
-- **LEP (Livret d’Épargne Populaire)** (FR), stale seit 2026-11-23 (10 Tage)
-- **LEP (sous conditions de revenus)** (FR), stale seit 2026-11-23 (10 Tage)
-- **BITCOIN** (PL), stale seit 2026-11-24 (9 Tage)
-- **Grenke Bank** (DE), stale seit 2026-12-02 (1 Tage)
-- **ZŁOTO** (PL), stale seit 2026-11-24 (9 Tage)
-- **Advanzia** (DE), stale seit 2026-11-28 (5 Tage)
-- **Livret Jeune ≥** (FR), stale seit 2026-11-23 (10 Tage)
-- **CHF/PLN** (PL), stale seit 2026-11-24 (9 Tage)
-- **EUR/USD** (PL), stale seit 2026-11-24 (9 Tage)
-- **EUR/PLN** (PL), stale seit 2026-11-24 (9 Tage)
-- **USD/PLN** (PL), stale seit 2026-11-24 (9 Tage)
+- **Skok z** (PL), stale seit 2026-11-25 (9 Tage)
+- **VeloBank daje** (PL), stale seit 2026-11-20 (14 Tage)
+- **Erste płaci** (PL), stale seit 2026-11-30 (4 Tage)
+- **Opel Bank** (DE), stale seit 2026-12-03 (1 Tage)
+- **HVB** (DE), stale seit 2026-12-03 (1 Tage)
+- **Cronbank** (DE), stale seit 2026-11-20 (14 Tage)
+- **SWK Bank** (DE), stale seit 2026-11-24 (10 Tage)
+- **Brocc Finance 0,05** (SE), stale seit 2026-11-30 (4 Tage)
+- **J&T Direktbank** (CZ), stale seit 2026-11-24 (10 Tage)
+- **Volkswagen Bank** (DE), stale seit 2026-11-30 (4 Tage)
+- **Saldo Bank 2,80** (SE), stale seit 2026-11-30 (4 Tage)
+- **Multitude Bank 2,60** (SE), stale seit 2026-11-30 (4 Tage)
+- **RiverBank** (LU), stale seit 2026-11-24 (10 Tage)
+- **Ikano Bank 1,40** (SE), stale seit 2026-11-30 (4 Tage)
+- **Northmill Bank 2,46** (SE), stale seit 2026-11-30 (4 Tage)
+- **Multitude Bank 2,60** (MT), stale seit 2026-11-30 (4 Tage)
+- **Raisin** (NL), stale seit 2026-11-21 (13 Tage)
+- **Bluestep Bank** (SE), stale seit 2026-12-03 (1 Tage)
+- **Nordax Bank 1,80** (SE), stale seit 2026-11-30 (4 Tage)
+- **Bankaktiebolaget Nordiska 2,10** (SE), stale seit 2026-11-30 (4 Tage)
+- **MIEDŹ** (PL), stale seit 2026-11-23 (11 Tage)
+- **JAK Medlemsbank 1,50** (SE), stale seit 2026-11-30 (4 Tage)
+- **Svea Bank 2,00** (SE), stale seit 2026-11-30 (4 Tage)
+- **Brixo** (SE), stale seit 2026-11-20 (14 Tage)
+- **Aros Kapital 2,25** (SE), stale seit 2026-11-30 (4 Tage)
+- **ROPA** (PL), stale seit 2026-11-23 (11 Tage)
+- **Serafim Finans** (SE), stale seit 2026-12-03 (1 Tage)
+- **Resurs Bank 2,35** (SE), stale seit 2026-11-22 (12 Tage)
+- **Carrefour Banque** (FR), stale seit 2026-12-02 (2 Tage)
+- **Instabank ASA** (NO), stale seit 2026-11-22 (12 Tage)
+- **Qred Bank** (SE), stale seit 2026-12-03 (1 Tage)
+- **Bank Norwegian 1,75** (SE), stale seit 2026-11-24 (10 Tage)
+- **Collector Bank** (NL), stale seit 2026-11-29 (5 Tage)
+- **LEP (Livret d’Épargne Populaire)** (FR), stale seit 2026-11-23 (11 Tage)
+- **LEP (sous conditions de revenus)** (FR), stale seit 2026-11-23 (11 Tage)
+- **BITCOIN** (PL), stale seit 2026-11-24 (10 Tage)
+- **Grenke Bank** (DE), stale seit 2026-12-02 (2 Tage)
+- **YapiKredi Deutschland** (DE), stale seit 2026-12-03 (1 Tage)
+- **ZŁOTO** (PL), stale seit 2026-11-24 (10 Tage)
+- **Advanzia** (DE), stale seit 2026-11-28 (6 Tage)
+- **Advanzia Bank** (LU), stale seit 2026-12-03 (1 Tage)
+- **Livret Jeune ≥** (FR), stale seit 2026-11-23 (11 Tage)
+- **CHF/PLN** (PL), stale seit 2026-11-24 (10 Tage)
+- **EUR/USD** (PL), stale seit 2026-11-24 (10 Tage)
+- **EUR/PLN** (PL), stale seit 2026-11-24 (10 Tage)
+- **USD/PLN** (PL), stale seit 2026-11-24 (10 Tage)
 
-## Zu lange stale - entfernt (2)
+## Neu hinzugekommen (6)
 
-- **Raisin Bank**
-- **Wormser**
-
-## Neu hinzugekommen (4)
-
-- **Trade Republic** (DE): 2.85 %
+- **BluOr Bank** (LV): 2.85 %
+- **Advanzia Bank** (DE): 2.71 %
 - **Instabank** (DE): 2.6 %
-- **imprebanca** (IT): 2.8 %
 - **Carrefour Banque** (NL): 2.51 %
+- **Finvesto (FNZ Bank)** (DE): 2.45 %
+- **Bank11** (DE): 4.11 %
 
 ---
 

@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-03T06:22:23+00:00",
+  "stand": "2026-12-04T14:24:14+00:00",
   "quelle": "European Central Bank Data Portal (data-api.ecb.europa.eu) und eurofxref",
   "lizenz_hinweis": "EZB-Daten sind frei nutzbar mit Quellenangabe.",
   "ezb_mir": {
@@ -68,20 +68,12 @@
     }
   },
   "estr": {
-    "aktuell_pct": 2.444,
-    "datum": "2026-12-01",
-    "veraenderung_30t_pp": 0.004,
+    "aktuell_pct": 2.445,
+    "datum": "2026-12-03",
+    "veraenderung_30t_pp": 0.003,
     "trend": "stabil",
     "serie": "EST.B.EU000A2X2A25.WT",
     "reihe": [
-      {
-        "datum": "2026-09-09",
-        "wert_pct": 2.189
-      },
-      {
-        "datum": "2026-09-10",
-        "wert_pct": 2.19
-      },
       {
         "datum": "2026-09-11",
         "wert_pct": 2.189
@@ -313,22 +305,30 @@
       {
         "datum": "2026-12-01",
         "wert_pct": 2.444
+      },
+      {
+        "datum": "2026-12-02",
+        "wert_pct": 2.444
+      },
+      {
+        "datum": "2026-12-03",
+        "wert_pct": 2.445
       }
     ]
   },
   "fx": {
-    "datum": "2026-12-02",
+    "datum": "2026-12-03",
     "kurse": {
-      "CZK": 24.337,
-      "DKK": 7.4734,
-      "GBP": 0.83385,
-      "HUF": 368.83,
-      "PLN": 4.4228,
-      "RON": 5.3379,
-      "SEK": 11.228,
-      "CHF": 0.9223,
+      "CZK": 24.331,
+      "DKK": 7.4733,
+      "GBP": 0.834,
+      "HUF": 369.48,
+      "PLN": 4.4325,
+      "RON": 5.342,
+      "SEK": 11.2225,
+      "CHF": 0.9187,
       "ISK": 137.0,
-      "NOK": 10.684,
+      "NOK": 10.677,
       "EUR": 1.0
     },
     "quelle": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
