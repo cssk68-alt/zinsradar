@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "stand": "2026-12-05T15:18:27+00:00",
-  "stand_datum": "2026-12-05",
+  "stand": "2026-12-06T15:20:32+00:00",
+  "stand_datum": "2026-12-06",
   "erzeugt_von": "scraper/run.py",
   "hinweis": "Keine Anlageberatung. Alle Angaben ohne Gewaehr. Zinssaetze koennen sich jederzeit aendern - vor Abschluss beim Anbieter pruefen.",
   "statistik": {
-    "angebote": 203,
-    "stale": 44,
+    "angebote": 202,
+    "stale": 43,
     "quellen_gesamt": 28,
     "quellen_erfolg": 21,
     "tier_verteilung": {
-      "2": 203
+      "2": 202
     },
-    "dauer_s": 124.6
+    "dauer_s": 120.2
   },
   "berechnung": {
     "risiko_abschlag_pp": {
@@ -28,7 +28,7 @@
     "formel_score": "netto_12m - risiko_abschlag[staatsrating_sp]"
   },
   "referenz": {
-    "stand": "2026-12-05T15:16:37+00:00",
+    "stand": "2026-12-06T15:18:48+00:00",
     "ezb_mir": {
       "AT": {
         "wert_pct": 0.5,
@@ -669,7 +669,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 3.66,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "flag": "pruefen",
       "flag_grund": "4.20 % liegt 3.66 pp ueber dem EZB-Landesdurchschnitt (0.54 %, 2026-10)",
@@ -756,10 +756,10 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
-      "vortag_zins_pct": 3.82,
-      "veraenderung_pp": 0.15
+      "vortag_zins_pct": 3.97,
+      "veraenderung_pp": 0.0
     },
     {
       "bank": "Opel Bank",
@@ -926,7 +926,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 3.36,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "flag": "pruefen",
       "flag_grund": "3.90 % liegt 3.36 pp ueber dem EZB-Landesdurchschnitt (0.54 %, 2026-10)",
@@ -997,7 +997,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 3.26,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "flag": "pruefen",
       "flag_grund": "3.80 % liegt 3.26 pp ueber dem EZB-Landesdurchschnitt (0.54 %, 2026-10)",
@@ -1141,7 +1141,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 3.22,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "flag": "pruefen",
       "flag_grund": "3.76 % liegt 3.22 pp ueber dem EZB-Landesdurchschnitt (0.54 %, 2026-10)",
@@ -1212,7 +1212,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 3.21,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "flag": "pruefen",
       "flag_grund": "3.75 % liegt 3.21 pp ueber dem EZB-Landesdurchschnitt (0.54 %, 2026-10)",
@@ -1283,7 +1283,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 3.21,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "flag": "pruefen",
       "flag_grund": "3.75 % liegt 3.21 pp ueber dem EZB-Landesdurchschnitt (0.54 %, 2026-10)",
@@ -1362,7 +1362,7 @@
       "ezb_landesdurchschnitt_pct": 0.05,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 3.75,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "flag": "pruefen",
       "flag_grund": "3.80 % liegt 3.75 pp ueber dem EZB-Landesdurchschnitt (0.05 %, 2026-10)",
@@ -1440,7 +1440,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 3.21,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "flag": "pruefen",
       "flag_grund": "3.75 % liegt 3.21 pp ueber dem EZB-Landesdurchschnitt (0.54 %, 2026-10)",
@@ -1511,7 +1511,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 3.14,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "flag": "pruefen",
       "flag_grund": "3.68 % liegt 3.14 pp ueber dem EZB-Landesdurchschnitt (0.54 %, 2026-10)",
@@ -1582,7 +1582,7 @@
       "ezb_landesdurchschnitt_pct": 0.5,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 3.2,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "flag": "pruefen",
       "flag_grund": "3.70 % liegt 3.20 pp ueber dem EZB-Landesdurchschnitt (0.50 %, 2026-10)",
@@ -1653,7 +1653,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 3.07,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "flag": "pruefen",
       "flag_grund": "3.61 % liegt 3.07 pp ueber dem EZB-Landesdurchschnitt (0.54 %, 2026-10)",
@@ -1732,7 +1732,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 3.57,
       "veraenderung_pp": 0.0
@@ -1874,7 +1874,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 3.5,
       "veraenderung_pp": 0.0
@@ -2029,7 +2029,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 3.5,
       "veraenderung_pp": 0.0
@@ -2181,10 +2181,10 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.96,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
-      "vortag_zins_pct": 3.45,
-      "veraenderung_pp": 0.05
+      "vortag_zins_pct": 3.5,
+      "veraenderung_pp": 0.0
     },
     {
       "bank": "Volkswagen Bank",
@@ -2321,7 +2321,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 3.47,
       "veraenderung_pp": 0.0
@@ -2390,7 +2390,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 3.45,
       "veraenderung_pp": 0.0
@@ -2459,7 +2459,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 3.45,
       "veraenderung_pp": 0.0
@@ -2599,7 +2599,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 3.4,
       "veraenderung_pp": 0.0
@@ -2739,7 +2739,7 @@
       "ezb_landesdurchschnitt_pct": 0.17,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 3.08,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "flag": "pruefen",
       "flag_grund": "3.25 % liegt 3.08 pp ueber dem EZB-Landesdurchschnitt (0.17 %, 2026-10)",
@@ -2810,7 +2810,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 3.4,
       "veraenderung_pp": 0.0
@@ -2950,7 +2950,7 @@
       "ezb_landesdurchschnitt_pct": 0.15,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.85,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.0,
       "veraenderung_pp": 0.0
@@ -3027,7 +3027,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 3.35,
       "veraenderung_pp": 0.0
@@ -3238,7 +3238,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 3.35,
       "veraenderung_pp": 0.0
@@ -3307,7 +3307,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 3.4,
       "veraenderung_pp": 0.0
@@ -3384,79 +3384,6 @@
       "stale_grund": "In diesem Lauf nicht mehr gefunden"
     },
     {
-      "bank": "Raisin",
-      "produkt": "Tagesgeld",
-      "land": "NL",
-      "quell_land": "NL",
-      "zinssatz_pct": 3.3,
-      "zinstyp": "variabel",
-      "aktionsdauer_monate": 0,
-      "nur_neukunden": false,
-      "folgezins_pct": 3.3,
-      "mindestanlage": null,
-      "mindestanlage_eur": null,
-      "hoechstanlage": null,
-      "hoechstanlage_eur": null,
-      "waehrung": "EUR",
-      "waehrungsrisiko": false,
-      "einlagensicherung_land": "NL",
-      "land_quelle": "quellenland_angenommen",
-      "quellen": [
-        {
-          "id": "spaarrente.nl",
-          "url": "https://www.spaarrente.nl/spaarrekening/",
-          "typ": "portal",
-          "extraction_tier": 2,
-          "extraction_method": "css_heuristik",
-          "confidence": 0.5
-        }
-      ],
-      "extraction_tier": 2,
-      "extraction_method": "css_heuristik",
-      "confidence": 0.5,
-      "dedupe_key": "raisin|tagesgeld|NL",
-      "override_key": "raisin|tagesgeld|nl",
-      "quellen_anzahl": 1,
-      "brutto_12m_pct": 3.3,
-      "folgezins_geschaetzt": false,
-      "qst_effektiv_mit_erstattung_pct": 0.0,
-      "qst_effektiv_ohne_erstattung_pct": 0.0,
-      "qst_begruendung_mit_erstattung": "den Niederlanden behält auf Zinsen deutscher Anleger nichts ein.",
-      "qst_begruendung_ohne_erstattung": "den Niederlanden behält auf Zinsen deutscher Anleger nichts ein.",
-      "qst_standard_pct": 0.0,
-      "qst_mit_dba_pct": 0.0,
-      "rueckerstattung_aufwand": "keiner",
-      "rueckerstattung_moeglich": false,
-      "rueckerstattung_formular": "Nicht erforderlich (0 % Zins-Quellensteuer)",
-      "rueckerstattung_quelle": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/vermogen_en_anmerkelijk_belang/",
-      "qst_reibung": null,
-      "netto_12m_mit_erstattung_pct": 3.3,
-      "netto_12m_ohne_erstattung_pct": 3.3,
-      "staatsrating_sp": "AAA",
-      "staatsrating_moodys": "Aaa",
-      "rating_gruppe": "AAA",
-      "risiko_abschlag_pp": 0.0,
-      "score_mit_erstattung": 3.3,
-      "score_ohne_erstattung": 3.3,
-      "einlagensicherung_betrag_eur": 100000,
-      "sicherungssystem_name": "Depositogarantiestelsel (DGS - De Nederlandsche Bank)",
-      "sicherung_quelle": "https://www.dnb.nl/en/reliable-financial-sector/deposit-guarantee-scheme/",
-      "land_waehrung": "EUR",
-      "netto_nach_abgeltungssteuer_mit_erstattung_pct": 2.4296,
-      "netto_nach_abgeltungssteuer_ohne_erstattung_pct": 2.4296,
-      "ezb_landesdurchschnitt_pct": 0.15,
-      "ezb_periode": "2026-09",
-      "differenz_zu_ezb_pp": 3.15,
-      "stand": "2026-11-21",
-      "stale": true,
-      "flag": "pruefen",
-      "flag_grund": "3.30 % liegt 3.15 pp ueber dem EZB-Landesdurchschnitt (0.15 %, 2026-09)",
-      "vortag_zins_pct": 3.3,
-      "veraenderung_pp": 0.0,
-      "stale_seit": "2026-11-21",
-      "stale_grund": "In diesem Lauf nicht mehr gefunden"
-    },
-    {
       "bank": "Raisin RenteBoost",
       "produkt": "Tagesgeld",
       "land": "NL",
@@ -3520,7 +3447,7 @@
       "ezb_landesdurchschnitt_pct": 0.15,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 3.15,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "flag": "pruefen",
       "flag_grund": "3.30 % liegt 3.15 pp ueber dem EZB-Landesdurchschnitt (0.15 %, 2026-10)",
@@ -3591,10 +3518,10 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.71,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
-      "vortag_zins_pct": 3.0,
-      "veraenderung_pp": 0.25
+      "vortag_zins_pct": 3.25,
+      "veraenderung_pp": 0.0
     },
     {
       "bank": "Bluestep Bank",
@@ -3731,7 +3658,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 3.25,
       "veraenderung_pp": 0.0
@@ -3824,7 +3751,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 3.25,
       "veraenderung_pp": 0.0
@@ -3964,7 +3891,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 3.2,
       "veraenderung_pp": 0.0
@@ -4033,7 +3960,7 @@
       "ezb_landesdurchschnitt_pct": 0.15,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.4,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 1.55,
       "veraenderung_pp": 0.0
@@ -4102,7 +4029,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 3.56,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "flag": "pruefen",
       "flag_grund": "4.10 % liegt 3.56 pp ueber dem EZB-Landesdurchschnitt (0.54 %, 2026-10)",
@@ -4173,7 +4100,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 3.15,
       "veraenderung_pp": 0.0
@@ -4383,7 +4310,7 @@
       "ezb_landesdurchschnitt_pct": 0.15,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 3.0,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 3.15,
       "veraenderung_pp": 0.0
@@ -4483,7 +4410,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 3.1,
       "veraenderung_pp": 0.0
@@ -4552,7 +4479,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 3.1,
       "veraenderung_pp": 0.0
@@ -4621,7 +4548,7 @@
       "ezb_landesdurchschnitt_pct": 0.15,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.05,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.2,
       "veraenderung_pp": 0.0
@@ -4690,7 +4617,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 3.07,
       "veraenderung_pp": 0.0
@@ -4759,7 +4686,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 3.05,
       "veraenderung_pp": 0.0
@@ -4914,7 +4841,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 3.05,
       "veraenderung_pp": 0.0
@@ -4983,7 +4910,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 3.05,
       "veraenderung_pp": 0.0
@@ -5123,7 +5050,7 @@
       "ezb_landesdurchschnitt_pct": 0.15,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.86,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 3.01,
       "veraenderung_pp": 0.0
@@ -5192,7 +5119,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.46,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 3.0,
       "veraenderung_pp": 0.0
@@ -5261,7 +5188,7 @@
       "ezb_landesdurchschnitt_pct": 0.15,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.75,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 1.9,
       "veraenderung_pp": 0.0
@@ -5345,7 +5272,7 @@
       "ezb_landesdurchschnitt_pct": 0.15,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.7,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 1.85,
       "veraenderung_pp": 0.0
@@ -5414,7 +5341,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 3.0,
       "veraenderung_pp": 0.0
@@ -5483,7 +5410,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.46,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 3.0,
       "veraenderung_pp": 0.0
@@ -5552,7 +5479,7 @@
       "ezb_landesdurchschnitt_pct": 0.05,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 4.05,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "flag": "pruefen",
       "flag_grund": "4.10 % liegt 4.05 pp ueber dem EZB-Landesdurchschnitt (0.05 %, 2026-10)",
@@ -5623,7 +5550,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.95,
       "veraenderung_pp": 0.0
@@ -5763,7 +5690,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 3.41,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "flag": "pruefen",
       "flag_grund": "3.95 % liegt 3.41 pp ueber dem EZB-Landesdurchschnitt (0.54 %, 2026-10)",
@@ -5834,7 +5761,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.37,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.91,
       "veraenderung_pp": 0.0
@@ -5903,7 +5830,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 3.0,
       "veraenderung_pp": 0.0
@@ -5972,7 +5899,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.9,
       "veraenderung_pp": 0.0
@@ -6041,7 +5968,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.9,
       "veraenderung_pp": 0.0
@@ -6180,7 +6107,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.85,
       "veraenderung_pp": 0.0
@@ -6320,7 +6247,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.85,
       "veraenderung_pp": 0.0
@@ -6397,7 +6324,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 3.46,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "flag": "pruefen",
       "flag_grund": "4.00 % liegt 3.46 pp ueber dem EZB-Landesdurchschnitt (0.54 %, 2026-10)",
@@ -6537,7 +6464,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 3.36,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "flag": "pruefen",
       "flag_grund": "3.90 % liegt 3.36 pp ueber dem EZB-Landesdurchschnitt (0.54 %, 2026-10)",
@@ -6616,7 +6543,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.8,
       "veraenderung_pp": 0.0
@@ -6685,7 +6612,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.8,
       "veraenderung_pp": 0.0
@@ -6754,7 +6681,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.26,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.8,
       "veraenderung_pp": 0.0
@@ -6823,7 +6750,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.21,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.75,
       "veraenderung_pp": 0.0
@@ -6892,7 +6819,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.21,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.75,
       "veraenderung_pp": 0.0
@@ -6961,7 +6888,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.85,
       "veraenderung_pp": 0.0
@@ -7030,7 +6957,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.21,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.75,
       "veraenderung_pp": 0.0
@@ -7099,7 +7026,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 3.46,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "flag": "pruefen",
       "flag_grund": "4.00 % liegt 3.46 pp ueber dem EZB-Landesdurchschnitt (0.54 %, 2026-10)",
@@ -7170,7 +7097,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.72,
       "veraenderung_pp": 0.0
@@ -7255,7 +7182,7 @@
       "ezb_landesdurchschnitt_pct": 0.05,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.7,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.75,
       "veraenderung_pp": 0.0
@@ -7360,7 +7287,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 3.46,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "flag": "pruefen",
       "flag_grund": "4.00 % liegt 3.46 pp ueber dem EZB-Landesdurchschnitt (0.54 %, 2026-10)",
@@ -7510,7 +7437,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.75,
       "veraenderung_pp": 0.0
@@ -7579,7 +7506,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.11,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.65,
       "veraenderung_pp": 0.0
@@ -7656,7 +7583,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 3.27,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "flag": "pruefen",
       "flag_grund": "3.81 % liegt 3.27 pp ueber dem EZB-Landesdurchschnitt (0.54 %, 2026-10)",
@@ -7727,7 +7654,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.6,
       "veraenderung_pp": 0.0
@@ -7946,7 +7873,7 @@
       "ezb_landesdurchschnitt_pct": 0.15,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.45,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.6,
       "veraenderung_pp": 0.0
@@ -8086,7 +8013,7 @@
       "ezb_landesdurchschnitt_pct": 0.26,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.59,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.85,
       "veraenderung_pp": 0.0
@@ -8183,7 +8110,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.59,
       "veraenderung_pp": 0.0
@@ -8252,7 +8179,7 @@
       "ezb_landesdurchschnitt_pct": 0.17,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 3.83,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "flag": "pruefen",
       "flag_grund": "4.00 % liegt 3.83 pp ueber dem EZB-Landesdurchschnitt (0.17 %, 2026-10)",
@@ -8338,7 +8265,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.55,
       "veraenderung_pp": 0.0
@@ -8415,7 +8342,7 @@
       "ezb_landesdurchschnitt_pct": 0.26,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.49,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.75,
       "veraenderung_pp": 0.0
@@ -8492,7 +8419,7 @@
       "ezb_landesdurchschnitt_pct": 0.26,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.54,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.8,
       "veraenderung_pp": 0.0
@@ -8561,7 +8488,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.0,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.54,
       "veraenderung_pp": 0.0
@@ -8630,7 +8557,7 @@
       "ezb_landesdurchschnitt_pct": 0.05,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.54,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.59,
       "veraenderung_pp": 0.0
@@ -8699,7 +8626,7 @@
       "ezb_landesdurchschnitt_pct": 0.05,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.54,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.59,
       "veraenderung_pp": 0.0
@@ -8768,7 +8695,7 @@
       "ezb_landesdurchschnitt_pct": 0.15,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.36,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.51,
       "veraenderung_pp": 0.0
@@ -8845,7 +8772,7 @@
       "ezb_landesdurchschnitt_pct": 0.15,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.36,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.51,
       "veraenderung_pp": 0.0
@@ -8937,7 +8864,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.97,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.51,
       "veraenderung_pp": 0.0
@@ -9014,7 +8941,7 @@
       "ezb_landesdurchschnitt_pct": 0.15,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.35,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.5,
       "veraenderung_pp": 0.0
@@ -9091,7 +9018,7 @@
       "ezb_landesdurchschnitt_pct": 0.26,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.49,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.75,
       "veraenderung_pp": 0.0
@@ -9160,7 +9087,7 @@
       "ezb_landesdurchschnitt_pct": 0.15,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.35,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.5,
       "veraenderung_pp": 0.0
@@ -9300,7 +9227,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.96,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.5,
       "veraenderung_pp": 0.0
@@ -9377,7 +9304,7 @@
       "ezb_landesdurchschnitt_pct": 0.15,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.35,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.5,
       "veraenderung_pp": 0.0
@@ -9446,7 +9373,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.5,
       "veraenderung_pp": 0.0
@@ -9523,7 +9450,7 @@
       "ezb_landesdurchschnitt_pct": 0.15,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.35,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.5,
       "veraenderung_pp": 0.0
@@ -9608,7 +9535,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.52,
       "veraenderung_pp": 0.0
@@ -9748,7 +9675,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.91,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.45,
       "veraenderung_pp": 0.0
@@ -9817,7 +9744,7 @@
       "ezb_landesdurchschnitt_pct": 0.05,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.45,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.5,
       "veraenderung_pp": 0.0
@@ -10024,7 +9951,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.45,
       "veraenderung_pp": 0.0
@@ -10093,7 +10020,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.91,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.45,
       "veraenderung_pp": 0.0
@@ -10306,7 +10233,7 @@
       "ezb_landesdurchschnitt_pct": 0.15,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.28,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.43,
       "veraenderung_pp": 0.0
@@ -10375,7 +10302,7 @@
       "ezb_landesdurchschnitt_pct": 0.23,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.23,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.46,
       "veraenderung_pp": 0.0
@@ -10444,7 +10371,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.86,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.4,
       "veraenderung_pp": 0.0
@@ -10584,7 +10511,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.83,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.37,
       "veraenderung_pp": 0.0
@@ -10669,7 +10596,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 3.57,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "flag": "pruefen",
       "flag_grund": "4.11 % liegt 3.57 pp ueber dem EZB-Landesdurchschnitt (0.54 %, 2026-10)",
@@ -10740,7 +10667,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.83,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.37,
       "veraenderung_pp": 0.0
@@ -10809,7 +10736,7 @@
       "ezb_landesdurchschnitt_pct": 0.05,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.95,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 3.0,
       "veraenderung_pp": 0.0
@@ -10878,7 +10805,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.35,
       "veraenderung_pp": 0.0
@@ -11062,7 +10989,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.75,
       "veraenderung_pp": 0.0
@@ -11159,7 +11086,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.28,
       "veraenderung_pp": 0.0
@@ -11228,7 +11155,7 @@
       "ezb_landesdurchschnitt_pct": 0.15,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.11,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.26,
       "veraenderung_pp": 0.0
@@ -11297,7 +11224,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 3.21,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "flag": "pruefen",
       "flag_grund": "3.75 % liegt 3.21 pp ueber dem EZB-Landesdurchschnitt (0.54 %, 2026-10)",
@@ -11376,7 +11303,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 3.71,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "flag": "pruefen",
       "flag_grund": "4.25 % liegt 3.71 pp ueber dem EZB-Landesdurchschnitt (0.54 %, 2026-10)",
@@ -11455,7 +11382,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.68,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.22,
       "veraenderung_pp": 0.0
@@ -11676,7 +11603,7 @@
       "ezb_landesdurchschnitt_pct": 0.15,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.95,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.1,
       "veraenderung_pp": 0.0
@@ -11745,10 +11672,10 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
-      "vortag_zins_pct": 3.3,
-      "veraenderung_pp": -1.27
+      "vortag_zins_pct": 2.03,
+      "veraenderung_pp": 0.0
     },
     {
       "bank": "Volvofinans Bank",
@@ -11814,7 +11741,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.0,
       "veraenderung_pp": 0.0
@@ -11883,7 +11810,7 @@
       "ezb_landesdurchschnitt_pct": 0.15,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.75,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 1.9,
       "veraenderung_pp": 0.0
@@ -11988,7 +11915,7 @@
       "ezb_landesdurchschnitt_pct": 0.15,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.7,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 1.85,
       "veraenderung_pp": 0.0
@@ -12088,7 +12015,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 3.46,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "flag": "pruefen",
       "flag_grund": "4.00 % liegt 3.46 pp ueber dem EZB-Landesdurchschnitt (0.54 %, 2026-10)",
@@ -12159,7 +12086,7 @@
       "ezb_landesdurchschnitt_pct": 0.15,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.65,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 1.8,
       "veraenderung_pp": 0.0
@@ -12228,7 +12155,7 @@
       "ezb_landesdurchschnitt_pct": 0.15,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.65,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 1.8,
       "veraenderung_pp": 0.0
@@ -12297,7 +12224,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 1.75,
       "veraenderung_pp": 0.0
@@ -12366,7 +12293,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 1.7,
       "veraenderung_pp": 0.0
@@ -12435,7 +12362,7 @@
       "ezb_landesdurchschnitt_pct": 0.15,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.55,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 1.7,
       "veraenderung_pp": 0.0
@@ -12504,7 +12431,7 @@
       "ezb_landesdurchschnitt_pct": 0.05,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.45,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.5,
       "veraenderung_pp": 0.0
@@ -12573,7 +12500,7 @@
       "ezb_landesdurchschnitt_pct": 0.05,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.45,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.5,
       "veraenderung_pp": 0.0
@@ -12642,7 +12569,7 @@
       "ezb_landesdurchschnitt_pct": 0.05,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.65,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 1.7,
       "veraenderung_pp": 0.0
@@ -12711,7 +12638,7 @@
       "ezb_landesdurchschnitt_pct": 0.05,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.65,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 1.7,
       "veraenderung_pp": 0.0
@@ -12780,7 +12707,7 @@
       "ezb_landesdurchschnitt_pct": 0.05,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.65,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 1.7,
       "veraenderung_pp": 0.0
@@ -12918,7 +12845,7 @@
       "ezb_landesdurchschnitt_pct": 0.15,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.5,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 1.65,
       "veraenderung_pp": 0.0
@@ -12987,7 +12914,7 @@
       "ezb_landesdurchschnitt_pct": 0.05,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 0.95,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 1.0,
       "veraenderung_pp": 0.0
@@ -13056,7 +12983,7 @@
       "ezb_landesdurchschnitt_pct": 0.15,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.46,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 1.61,
       "veraenderung_pp": 0.0
@@ -13125,7 +13052,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 1.6,
       "veraenderung_pp": 0.0
@@ -13194,7 +13121,7 @@
       "ezb_landesdurchschnitt_pct": 0.15,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.45,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 1.6,
       "veraenderung_pp": 0.0
@@ -13263,7 +13190,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 1.55,
       "veraenderung_pp": 0.0
@@ -13332,7 +13259,7 @@
       "ezb_landesdurchschnitt_pct": 0.05,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.25,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.3,
       "veraenderung_pp": 0.0
@@ -13401,7 +13328,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 0.97,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 1.51,
       "veraenderung_pp": 0.0
@@ -13470,7 +13397,7 @@
       "ezb_landesdurchschnitt_pct": 0.15,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.35,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 1.5,
       "veraenderung_pp": 0.0
@@ -13539,7 +13466,7 @@
       "ezb_landesdurchschnitt_pct": 0.05,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.2,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.25,
       "veraenderung_pp": 0.0
@@ -13608,7 +13535,7 @@
       "ezb_landesdurchschnitt_pct": 0.05,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.2,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.25,
       "veraenderung_pp": 0.0
@@ -13677,7 +13604,7 @@
       "ezb_landesdurchschnitt_pct": 0.05,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.15,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.2,
       "veraenderung_pp": 0.0
@@ -13746,7 +13673,7 @@
       "ezb_landesdurchschnitt_pct": 0.05,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.46,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 1.51,
       "veraenderung_pp": 0.0
@@ -13815,7 +13742,7 @@
       "ezb_landesdurchschnitt_pct": 0.05,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.0,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.05,
       "veraenderung_pp": 0.0
@@ -13884,7 +13811,7 @@
       "ezb_landesdurchschnitt_pct": 0.05,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.95,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.0,
       "veraenderung_pp": 0.0
@@ -13953,7 +13880,7 @@
       "ezb_landesdurchschnitt_pct": 0.05,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.95,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 2.0,
       "veraenderung_pp": 0.0
@@ -14022,7 +13949,7 @@
       "ezb_landesdurchschnitt_pct": 0.15,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.15,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 1.3,
       "veraenderung_pp": 0.0
@@ -14091,7 +14018,7 @@
       "ezb_landesdurchschnitt_pct": 0.15,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.15,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 1.3,
       "veraenderung_pp": 0.0
@@ -14160,7 +14087,7 @@
       "ezb_landesdurchschnitt_pct": 0.15,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.1,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 1.25,
       "veraenderung_pp": 0.0
@@ -14229,7 +14156,7 @@
       "ezb_landesdurchschnitt_pct": 0.15,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.1,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 1.25,
       "veraenderung_pp": 0.0
@@ -14323,7 +14250,7 @@
       "ezb_landesdurchschnitt_pct": 0.15,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.1,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 1.25,
       "veraenderung_pp": 0.0
@@ -14392,7 +14319,7 @@
       "ezb_landesdurchschnitt_pct": 0.15,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.1,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 1.25,
       "veraenderung_pp": 0.0
@@ -14461,7 +14388,7 @@
       "ezb_landesdurchschnitt_pct": 0.05,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.75,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 1.8,
       "veraenderung_pp": 0.0
@@ -14530,7 +14457,7 @@
       "ezb_landesdurchschnitt_pct": 0.05,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.75,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 1.8,
       "veraenderung_pp": 0.0
@@ -14599,7 +14526,7 @@
       "ezb_landesdurchschnitt_pct": 0.05,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.75,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 1.8,
       "veraenderung_pp": 0.0
@@ -14668,7 +14595,7 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 3.96,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "flag": "pruefen",
       "flag_grund": "4.50 % liegt 3.96 pp ueber dem EZB-Landesdurchschnitt (0.54 %, 2026-10)",
@@ -14739,7 +14666,7 @@
       "ezb_landesdurchschnitt_pct": 0.05,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.55,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 1.6,
       "veraenderung_pp": 0.0
@@ -14808,7 +14735,7 @@
       "ezb_landesdurchschnitt_pct": 0.05,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 1.45,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 1.5,
       "veraenderung_pp": 0.0
@@ -14877,7 +14804,7 @@
       "ezb_landesdurchschnitt_pct": null,
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 0.6,
       "veraenderung_pp": 0.0
@@ -15088,7 +15015,7 @@
       "ezb_landesdurchschnitt_pct": 0.05,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 0.5,
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "stale": false,
       "vortag_zins_pct": 0.55,
       "veraenderung_pp": 0.0
