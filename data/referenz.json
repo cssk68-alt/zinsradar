@@ -1,33 +1,19 @@
 {
-  "stand": "2026-12-07T18:36:24+00:00",
+  "stand": "2026-12-08T17:53:54+00:00",
   "quelle": "European Central Bank Data Portal (data-api.ecb.europa.eu) und eurofxref",
   "lizenz_hinweis": "EZB-Daten sind frei nutzbar mit Quellenangabe.",
   "ezb_mir": {
+    "AT": {
+      "wert_pct": 0.5,
+      "periode": "2026-10",
+      "serie": "MIR.M.AT.B.L21.A.R.A.2250.EUR.N",
+      "titel": "Bank interest rates on overnight deposits from households",
+      "status": "A"
+    },
     "DE": {
       "wert_pct": 0.54,
       "periode": "2026-10",
       "serie": "MIR.M.DE.B.L21.A.R.A.2250.EUR.N",
-      "titel": "Bank interest rates on overnight deposits from households",
-      "status": "P"
-    },
-    "FR": {
-      "wert_pct": 0.05,
-      "periode": "2026-10",
-      "serie": "MIR.M.FR.B.L21.A.R.A.2250.EUR.N",
-      "titel": "Bank interest rates on overnight deposits from households",
-      "status": "P"
-    },
-    "NL": {
-      "wert_pct": 0.15,
-      "periode": "2026-10",
-      "serie": "MIR.M.NL.B.L21.A.R.A.2250.EUR.N",
-      "titel": "Bank interest rates on overnight deposits from households",
-      "status": "A"
-    },
-    "IT": {
-      "wert_pct": 0.26,
-      "periode": "2026-10",
-      "serie": "MIR.M.IT.B.L21.A.R.A.2250.EUR.N",
       "titel": "Bank interest rates on overnight deposits from households",
       "status": "P"
     },
@@ -38,17 +24,31 @@
       "titel": "Bank interest rates on overnight deposits from households",
       "status": "P"
     },
-    "AT": {
-      "wert_pct": 0.5,
+    "FR": {
+      "wert_pct": 0.05,
       "periode": "2026-10",
-      "serie": "MIR.M.AT.B.L21.A.R.A.2250.EUR.N",
+      "serie": "MIR.M.FR.B.L21.A.R.A.2250.EUR.N",
       "titel": "Bank interest rates on overnight deposits from households",
-      "status": "A"
+      "status": "P"
     },
     "IE": {
       "wert_pct": 0.23,
       "periode": "2026-10",
       "serie": "MIR.M.IE.B.L21.A.R.A.2250.EUR.N",
+      "titel": "Bank interest rates on overnight deposits from households",
+      "status": "A"
+    },
+    "IT": {
+      "wert_pct": 0.26,
+      "periode": "2026-10",
+      "serie": "MIR.M.IT.B.L21.A.R.A.2250.EUR.N",
+      "titel": "Bank interest rates on overnight deposits from households",
+      "status": "P"
+    },
+    "NL": {
+      "wert_pct": 0.15,
+      "periode": "2026-10",
+      "serie": "MIR.M.NL.B.L21.A.R.A.2250.EUR.N",
       "titel": "Bank interest rates on overnight deposits from households",
       "status": "A"
     },
@@ -69,15 +69,11 @@
   },
   "estr": {
     "aktuell_pct": 2.445,
-    "datum": "2026-12-04",
-    "veraenderung_30t_pp": 0.003,
+    "datum": "2026-12-07",
+    "veraenderung_30t_pp": 0.004,
     "trend": "stabil",
     "serie": "EST.B.EU000A2X2A25.WT",
     "reihe": [
-      {
-        "datum": "2026-09-14",
-        "wert_pct": 2.19
-      },
       {
         "datum": "2026-09-15",
         "wert_pct": 2.19
@@ -313,22 +309,26 @@
       {
         "datum": "2026-12-04",
         "wert_pct": 2.445
+      },
+      {
+        "datum": "2026-12-07",
+        "wert_pct": 2.445
       }
     ]
   },
   "fx": {
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "kurse": {
-      "CZK": 24.387,
-      "DKK": 7.4734,
-      "GBP": 0.8367,
-      "HUF": 369.35,
-      "PLN": 4.43,
-      "RON": 5.3491,
-      "SEK": 11.214,
-      "CHF": 0.9259,
+      "CZK": 24.485,
+      "DKK": 7.4739,
+      "GBP": 0.8349,
+      "HUF": 368.8,
+      "PLN": 4.4483,
+      "RON": 5.3502,
+      "SEK": 11.2315,
+      "CHF": 0.9278,
       "ISK": 137.0,
-      "NOK": 10.744,
+      "NOK": 10.6955,
       "EUR": 1.0
     },
     "quelle": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
