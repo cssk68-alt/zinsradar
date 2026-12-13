@@ -1,6 +1,6 @@
-# Lauf-Report 2026-12-12
+# Lauf-Report 2026-12-13
 
-Erstellt: 2026-12-12T21:41:26+00:00
+Erstellt: 2026-12-13T21:00:02+00:00
 
 ## Zusammenfassung
 
@@ -11,16 +11,16 @@ Erstellt: 2026-12-12T21:41:26+00:00
 | Quellen durch robots.txt uebersprungen | 0 |
 | Quellen ohne Treffer | 7 |
 | Rohtreffer | 325 |
-| Angebote nach Dedupe | 202 |
-| Angebote im Ergebnis | 202 |
-| davon stale | 38 |
-| Laufzeit (s) | 125.0 |
+| Angebote nach Dedupe | 201 |
+| Angebote im Ergebnis | 201 |
+| davon stale | 37 |
+| Laufzeit (s) | 125.7 |
 
 ### Extraktionsstufen
 
 | Stufe | Angebote |
 | --- | ---: |
-| Stufe 2 | 202 |
+| Stufe 2 | 201 |
 
 ### Welche Quelle lief auf welcher Stufe
 
@@ -40,7 +40,7 @@ Erstellt: 2026-12-12T21:41:26+00:00
 | tucapital.es | 2 | css_heuristik | 2 |  |
 | bankier.pl | 2 | css_heuristik | 7 |  |
 | compricer.se | 2 | css_heuristik | 46 |  |
-| bankinter.pt | - | - | 0 | HTTP 403 |
+| bankinter.pt | - | - | 0 | HTTP 404 |
 | ing.de | 2 | css_heuristik | 2 |  |
 | consorsbank.de | 2 | css_heuristik | 1 |  |
 | comdirect.de | - | - | 0 | HTTP 404 |
@@ -101,46 +101,49 @@ wie frische Treffer. Was dabei aufgefallen ist:
 - **ING** (DE): 4.0 % vs. EZB 0.54 % (+3.46 pp)
 - **XTB Broker** (DE): 4.5 % vs. EZB 0.54 % (+3.96 pp)
 
-## Heute nicht gefunden - als stale behalten (38)
+## Heute nicht gefunden - als stale behalten (37)
 
-- **Erste płaci** (PL), stale seit 2026-11-30 (12 Tage)
-- **Klarna** (SE), stale seit 2026-12-11 (1 Tage)
-- **Brocc Finance 0,05** (SE), stale seit 2026-11-30 (12 Tage)
-- **Volkswagen Bank** (DE), stale seit 2026-11-30 (12 Tage)
-- **Saldo Bank 2,80** (SE), stale seit 2026-11-30 (12 Tage)
-- **Multitude Bank** (SE), stale seit 2026-12-06 (6 Tage)
-- **Qred** (SE), stale seit 2026-12-06 (6 Tage)
-- **Ikano Bank** (SE), stale seit 2026-12-09 (3 Tage)
-- **Northmill Bank** (SE), stale seit 2026-12-04 (8 Tage)
-- **Aros Kapital** (SE), stale seit 2026-12-09 (3 Tage)
-- **Multitude Bank** (MT), stale seit 2026-12-06 (6 Tage)
-- **Bluestep Bank** (SE), stale seit 2026-12-03 (9 Tage)
-- **Nordax Bank** (SE), stale seit 2026-12-11 (1 Tage)
-- **Bankaktiebolaget Nordiska 2,10** (SE), stale seit 2026-11-30 (12 Tage)
-- **JAK Medlemsbank** (SE), stale seit 2026-12-10 (2 Tage)
-- **Svea Bank 2,00** (SE), stale seit 2026-11-30 (12 Tage)
-- **Serafim Finans** (SE), stale seit 2026-12-08 (4 Tage)
-- **Carrefour Banque** (FR), stale seit 2026-12-02 (10 Tage)
-- **Morrow Bank 2,20** (SE), stale seit 2026-12-09 (3 Tage)
-- **Qred Bank** (SE), stale seit 2026-12-03 (9 Tage)
-- **Skandia** (SE), stale seit 2026-12-11 (1 Tage)
-- **imprebanca** (IT), stale seit 2026-12-10 (2 Tage)
-- **Banca Progetto** (IT), stale seit 2026-12-10 (2 Tage)
-- **LEP (Livret d’Épargne Populaire)** (FR), stale seit 2026-12-08 (4 Tage)
-- **LEP (sous conditions de revenus)** (FR), stale seit 2026-12-08 (4 Tage)
-- **YapiKredi Deutschland** (DE), stale seit 2026-12-03 (9 Tage)
-- **BITCOIN** (PL), stale seit 2026-12-08 (4 Tage)
-- **Advanzia** (DE), stale seit 2026-11-28 (14 Tage)
-- **Advanzia Bank** (LU), stale seit 2026-12-03 (9 Tage)
-- **Compte épargne Revolut** (FR), stale seit 2026-12-08 (4 Tage)
-- **Livret Jeune ≥** (FR), stale seit 2026-12-08 (4 Tage)
-- **Bestandskundenzins (Anträge gestellt ab 05.11.2024)** (DE), stale seit 2026-12-06 (6 Tage)
-- **MIEDŹ** (PL), stale seit 2026-12-09 (3 Tage)
-- **ROPA** (PL), stale seit 2026-12-09 (3 Tage)
-- **USD/PLN** (PL), stale seit 2026-12-09 (3 Tage)
-- **EUR/PLN** (PL), stale seit 2026-12-09 (3 Tage)
-- **EUR/USD** (PL), stale seit 2026-12-09 (3 Tage)
-- **CHF/PLN** (PL), stale seit 2026-12-09 (3 Tage)
+- **Erste płaci** (PL), stale seit 2026-11-30 (13 Tage)
+- **Klarna** (SE), stale seit 2026-12-11 (2 Tage)
+- **Brocc Finance 0,05** (SE), stale seit 2026-11-30 (13 Tage)
+- **Volkswagen Bank** (DE), stale seit 2026-11-30 (13 Tage)
+- **Saldo Bank 2,80** (SE), stale seit 2026-11-30 (13 Tage)
+- **Multitude Bank** (SE), stale seit 2026-12-06 (7 Tage)
+- **Qred** (SE), stale seit 2026-12-06 (7 Tage)
+- **Ikano Bank** (SE), stale seit 2026-12-09 (4 Tage)
+- **Northmill Bank** (SE), stale seit 2026-12-04 (9 Tage)
+- **Aros Kapital** (SE), stale seit 2026-12-09 (4 Tage)
+- **Multitude Bank** (MT), stale seit 2026-12-06 (7 Tage)
+- **Bluestep Bank** (SE), stale seit 2026-12-03 (10 Tage)
+- **Nordax Bank** (SE), stale seit 2026-12-11 (2 Tage)
+- **Bankaktiebolaget Nordiska 2,10** (SE), stale seit 2026-11-30 (13 Tage)
+- **JAK Medlemsbank** (SE), stale seit 2026-12-10 (3 Tage)
+- **Svea Bank 2,00** (SE), stale seit 2026-11-30 (13 Tage)
+- **Serafim Finans** (SE), stale seit 2026-12-08 (5 Tage)
+- **Carrefour Banque** (FR), stale seit 2026-12-02 (11 Tage)
+- **Morrow Bank 2,20** (SE), stale seit 2026-12-09 (4 Tage)
+- **Qred Bank** (SE), stale seit 2026-12-03 (10 Tage)
+- **Skandia** (SE), stale seit 2026-12-11 (2 Tage)
+- **imprebanca** (IT), stale seit 2026-12-10 (3 Tage)
+- **Banca Progetto** (IT), stale seit 2026-12-10 (3 Tage)
+- **LEP (Livret d’Épargne Populaire)** (FR), stale seit 2026-12-08 (5 Tage)
+- **LEP (sous conditions de revenus)** (FR), stale seit 2026-12-08 (5 Tage)
+- **YapiKredi Deutschland** (DE), stale seit 2026-12-03 (10 Tage)
+- **BITCOIN** (PL), stale seit 2026-12-08 (5 Tage)
+- **Advanzia Bank** (LU), stale seit 2026-12-03 (10 Tage)
+- **Compte épargne Revolut** (FR), stale seit 2026-12-08 (5 Tage)
+- **Livret Jeune ≥** (FR), stale seit 2026-12-08 (5 Tage)
+- **Bestandskundenzins (Anträge gestellt ab 05.11.2024)** (DE), stale seit 2026-12-06 (7 Tage)
+- **MIEDŹ** (PL), stale seit 2026-12-09 (4 Tage)
+- **ROPA** (PL), stale seit 2026-12-09 (4 Tage)
+- **USD/PLN** (PL), stale seit 2026-12-09 (4 Tage)
+- **EUR/PLN** (PL), stale seit 2026-12-09 (4 Tage)
+- **EUR/USD** (PL), stale seit 2026-12-09 (4 Tage)
+- **CHF/PLN** (PL), stale seit 2026-12-09 (4 Tage)
+
+## Zu lange stale - entfernt (1)
+
+- **Advanzia**
 
 ## Neu hinzugekommen (7)
 
