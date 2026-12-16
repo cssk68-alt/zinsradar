@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "stand": "2026-12-16T01:59:12+00:00",
+  "stand": "2026-12-16T16:47:15+00:00",
   "stand_datum": "2026-12-16",
   "erzeugt_von": "scraper/run.py",
   "hinweis": "Keine Anlageberatung. Alle Angaben ohne Gewaehr. Zinssaetze koennen sich jederzeit aendern - vor Abschluss beim Anbieter pruefen.",
   "statistik": {
-    "angebote": 202,
+    "angebote": 203,
     "stale": 38,
     "quellen_gesamt": 28,
     "quellen_erfolg": 21,
     "tier_verteilung": {
-      "2": 202
+      "2": 203
     },
-    "dauer_s": 119.1
+    "dauer_s": 125.4
   },
   "berechnung": {
     "risiko_abschlag_pp": {
@@ -28,7 +28,7 @@
     "formel_score": "netto_12m - risiko_abschlag[staatsrating_sp]"
   },
   "referenz": {
-    "stand": "2026-12-16T01:57:23+00:00",
+    "stand": "2026-12-16T16:45:28+00:00",
     "ezb_mir": {
       "AT": {
         "wert_pct": 0.5,
@@ -96,16 +96,12 @@
     },
     "estr": {
       "aktuell_pct": 2.443,
-      "datum": "2026-12-14",
-      "veraenderung_30t_pp": 0.002,
+      "datum": "2026-12-15",
+      "veraenderung_30t_pp": -0.002,
       "trend": "stabil",
       "serie": "EST.B.EU000A2X2A25.WT"
     },
     "estr_reihe": [
-      {
-        "datum": "2026-11-03",
-        "wert_pct": 2.445
-      },
       {
         "datum": "2026-11-04",
         "wert_pct": 2.442
@@ -221,20 +217,24 @@
       {
         "datum": "2026-12-14",
         "wert_pct": 2.443
+      },
+      {
+        "datum": "2026-12-15",
+        "wert_pct": 2.443
       }
     ],
-    "fx_datum": "2026-12-15",
+    "fx_datum": "2026-12-16",
     "fx_kurse": {
-      "CZK": 24.494,
+      "CZK": 24.519,
       "DKK": 7.4758,
-      "GBP": 0.83685,
-      "HUF": 368.45,
-      "PLN": 4.4655,
-      "RON": 5.3463,
-      "SEK": 11.3465,
-      "CHF": 0.9321,
+      "GBP": 0.83885,
+      "HUF": 367.48,
+      "PLN": 4.4683,
+      "RON": 5.3471,
+      "SEK": 11.3685,
+      "CHF": 0.9326,
       "ISK": 136.6,
-      "NOK": 10.845,
+      "NOK": 10.8365,
       "EUR": 1.0
     }
   },
@@ -260,7 +260,7 @@
       "url": "https://www.biallo.de/tagesgeld/",
       "tier": 2,
       "methode": "css_heuristik",
-      "treffer": 6,
+      "treffer": 5,
       "fehler": ""
     },
     {
@@ -268,7 +268,7 @@
       "url": "https://www.finanzfluss.de/vergleich/tagesgeld/",
       "tier": 2,
       "methode": "css_heuristik",
-      "treffer": 32,
+      "treffer": 34,
       "fehler": ""
     },
     {
@@ -340,7 +340,7 @@
       "url": "https://www.bankier.pl/gospodarka/wskazniki-finansowe/lokaty-i-konta-oszczednosciowe",
       "tier": 2,
       "methode": "css_heuristik",
-      "treffer": 7,
+      "treffer": 9,
       "fehler": ""
     },
     {
@@ -673,8 +673,8 @@
       "stale": false,
       "flag": "pruefen",
       "flag_grund": "4.01 % liegt 3.47 pp ueber dem EZB-Landesdurchschnitt (0.54 %, 2026-10)",
-      "vortag_zins_pct": 3.95,
-      "veraenderung_pp": 0.06
+      "vortag_zins_pct": 4.01,
+      "veraenderung_pp": 0.0
     },
     {
       "bank": "TF Bank AB",
@@ -928,8 +928,8 @@
       "stale": false,
       "flag": "pruefen",
       "flag_grund": "3.82 % liegt 3.28 pp ueber dem EZB-Landesdurchschnitt (0.54 %, 2026-10)",
-      "vortag_zins_pct": 3.5,
-      "veraenderung_pp": 0.32
+      "vortag_zins_pct": 3.82,
+      "veraenderung_pp": 0.0
     },
     {
       "bank": "Hamburg Direct Bank",
@@ -1140,7 +1140,9 @@
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
       "stand": "2026-12-16",
-      "stale": false
+      "stale": false,
+      "vortag_zins_pct": 3.77,
+      "veraenderung_pp": 0.0
     },
     {
       "bank": "HVB",
@@ -1752,7 +1754,9 @@
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
       "stand": "2026-12-16",
-      "stale": false
+      "stale": false,
+      "vortag_zins_pct": 3.5,
+      "veraenderung_pp": 0.0
     },
     {
       "bank": "HoistSpar",
@@ -1911,8 +1915,8 @@
       "differenz_zu_ezb_pp": 2.96,
       "stand": "2026-12-16",
       "stale": false,
-      "vortag_zins_pct": 3.75,
-      "veraenderung_pp": -0.25
+      "vortag_zins_pct": 3.5,
+      "veraenderung_pp": 0.0
     },
     {
       "bank": "KT Bank",
@@ -2055,9 +2059,11 @@
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 2.96,
       "stand": "2026-12-16",
-      "stale": false,
+      "stale": true,
       "vortag_zins_pct": 3.5,
-      "veraenderung_pp": 0.0
+      "veraenderung_pp": 0.0,
+      "stale_seit": "2026-12-16",
+      "stale_grund": "In diesem Lauf nicht mehr gefunden"
     },
     {
       "bank": "Arktika Spar",
@@ -2332,8 +2338,8 @@
       "differenz_zu_ezb_pp": null,
       "stand": "2026-12-16",
       "stale": false,
-      "vortag_zins_pct": 3.3,
-      "veraenderung_pp": 0.1
+      "vortag_zins_pct": 3.4,
+      "veraenderung_pp": 0.0
     },
     {
       "bank": "Multitude Bank",
@@ -2682,7 +2688,9 @@
       "ezb_periode": null,
       "differenz_zu_ezb_pp": null,
       "stand": "2026-12-16",
-      "stale": false
+      "stale": false,
+      "vortag_zins_pct": 3.4,
+      "veraenderung_pp": 0.0
     },
     {
       "bank": "Qred",
@@ -4357,8 +4365,8 @@
       "differenz_zu_ezb_pp": null,
       "stand": "2026-12-16",
       "stale": false,
-      "vortag_zins_pct": 3.05,
-      "veraenderung_pp": 0.1
+      "vortag_zins_pct": 3.15,
+      "veraenderung_pp": 0.0
     },
     {
       "bank": "bunq Free",
@@ -4495,8 +4503,8 @@
       "differenz_zu_ezb_pp": null,
       "stand": "2026-12-16",
       "stale": false,
-      "vortag_zins_pct": 3.07,
-      "veraenderung_pp": 0.03
+      "vortag_zins_pct": 3.1,
+      "veraenderung_pp": 0.0
     },
     {
       "bank": "Marginalen",
@@ -4772,7 +4780,9 @@
       "stand": "2026-12-16",
       "stale": false,
       "flag": "pruefen",
-      "flag_grund": "4.25 % liegt 3.71 pp ueber dem EZB-Landesdurchschnitt (0.54 %, 2026-10)"
+      "flag_grund": "4.25 % liegt 3.71 pp ueber dem EZB-Landesdurchschnitt (0.54 %, 2026-10)",
+      "vortag_zins_pct": 4.25,
+      "veraenderung_pp": 0.0
     },
     {
       "bank": "Serafim Finans",
@@ -5838,6 +5848,75 @@
       "veraenderung_pp": 0.0
     },
     {
+      "bank": "Ford Money",
+      "produkt": "Tagesgeld",
+      "land": "DE",
+      "quell_land": "DE",
+      "zinssatz_pct": 2.91,
+      "zinstyp": "variabel",
+      "aktionsdauer_monate": 0,
+      "nur_neukunden": false,
+      "folgezins_pct": 2.91,
+      "mindestanlage": null,
+      "mindestanlage_eur": null,
+      "hoechstanlage": null,
+      "hoechstanlage_eur": null,
+      "waehrung": "EUR",
+      "waehrungsrisiko": false,
+      "einlagensicherung_land": "DE",
+      "land_quelle": "quellenland_angenommen",
+      "quellen": [
+        {
+          "id": "tagesgeldvergleich.com",
+          "url": "https://www.tagesgeldvergleich.com/",
+          "typ": "portal",
+          "extraction_tier": 2,
+          "extraction_method": "css_heuristik",
+          "confidence": 0.5
+        }
+      ],
+      "extraction_tier": 2,
+      "extraction_method": "css_heuristik",
+      "confidence": 0.5,
+      "dedupe_key": "ford money|tagesgeld|DE",
+      "override_key": "ford money|tagesgeld|de",
+      "quellen_anzahl": 1,
+      "brutto_12m_pct": 2.91,
+      "folgezins_geschaetzt": false,
+      "qst_effektiv_mit_erstattung_pct": 0.0,
+      "qst_effektiv_ohne_erstattung_pct": 0.0,
+      "qst_begruendung_mit_erstattung": "Eine deutsche Bank behält keine ausländische Steuer ein. Die deutsche Abgeltungssteuer trifft alle Anbieter gleich und bleibt deshalb aus der Bewertung heraus.",
+      "qst_begruendung_ohne_erstattung": "Eine deutsche Bank behält keine ausländische Steuer ein. Die deutsche Abgeltungssteuer trifft alle Anbieter gleich und bleibt deshalb aus der Bewertung heraus.",
+      "qst_standard_pct": 25.0,
+      "qst_mit_dba_pct": 25.0,
+      "rueckerstattung_aufwand": "keiner",
+      "rueckerstattung_moeglich": false,
+      "rueckerstattung_formular": "Freistellungsauftrag / NV-Bescheinigung (Inlandsfall)",
+      "rueckerstattung_quelle": "https://www.bzst.de/DE/Privatpersonen/Kapitalertraege/kapitalertraege_node.html",
+      "qst_reibung": null,
+      "netto_12m_mit_erstattung_pct": 2.91,
+      "netto_12m_ohne_erstattung_pct": 2.91,
+      "staatsrating_sp": "AAA",
+      "staatsrating_moodys": "Aaa",
+      "rating_gruppe": "AAA",
+      "risiko_abschlag_pp": 0.0,
+      "score_mit_erstattung": 2.91,
+      "score_ohne_erstattung": 2.91,
+      "einlagensicherung_betrag_eur": 100000,
+      "sicherungssystem_name": "Entschädigungseinrichtung deutscher Banken GmbH (EdB)",
+      "sicherung_quelle": "https://www.edb-banken.de/",
+      "land_waehrung": "EUR",
+      "netto_nach_abgeltungssteuer_mit_erstattung_pct": 2.1425,
+      "netto_nach_abgeltungssteuer_ohne_erstattung_pct": 2.1425,
+      "ezb_landesdurchschnitt_pct": 0.54,
+      "ezb_periode": "2026-10",
+      "differenz_zu_ezb_pp": 2.37,
+      "stand": "2026-12-16",
+      "stale": false,
+      "vortag_zins_pct": 3.75,
+      "veraenderung_pp": -0.84
+    },
+    {
       "bank": "Ferratum (Multitude Bank)",
       "produkt": "Tagesgeld",
       "land": "MT",
@@ -6279,6 +6358,83 @@
       "veraenderung_pp": 0.0
     },
     {
+      "bank": "Instabank",
+      "produkt": "Tagesgeld",
+      "land": "NO",
+      "quell_land": "DE",
+      "zinssatz_pct": 2.78,
+      "zinstyp": "variabel",
+      "aktionsdauer_monate": 0,
+      "nur_neukunden": false,
+      "folgezins_pct": 2.78,
+      "mindestanlage": null,
+      "mindestanlage_eur": null,
+      "hoechstanlage": null,
+      "hoechstanlage_eur": null,
+      "waehrung": "NOK",
+      "waehrungsrisiko": true,
+      "einlagensicherung_land": "NO",
+      "land_quelle": "erkannt",
+      "quellen": [
+        {
+          "id": "tagesgeld.info",
+          "url": "https://www.tagesgeld.info/",
+          "typ": "portal",
+          "extraction_tier": 2,
+          "extraction_method": "css_heuristik",
+          "confidence": 0.5
+        },
+        {
+          "id": "finanztip.de",
+          "url": "https://www.finanztip.de/tagesgeld/",
+          "typ": "portal",
+          "extraction_tier": 2,
+          "extraction_method": "css_heuristik",
+          "confidence": 0.5
+        }
+      ],
+      "extraction_tier": 2,
+      "extraction_method": "css_heuristik",
+      "confidence": 0.5,
+      "dedupe_key": "instabank|tagesgeld|NO",
+      "override_key": "instabank|tagesgeld|no",
+      "quellen_anzahl": 2,
+      "brutto_12m_pct": 2.78,
+      "folgezins_geschaetzt": false,
+      "qst_effektiv_mit_erstattung_pct": 0.0,
+      "qst_effektiv_ohne_erstattung_pct": 0.0,
+      "qst_begruendung_mit_erstattung": "Norwegen behält auf Zinsen deutscher Anleger nichts ein.",
+      "qst_begruendung_ohne_erstattung": "Norwegen behält auf Zinsen deutscher Anleger nichts ein.",
+      "qst_standard_pct": 0.0,
+      "qst_mit_dba_pct": 0.0,
+      "rueckerstattung_aufwand": "keiner",
+      "rueckerstattung_moeglich": false,
+      "rueckerstattung_formular": "Nicht erforderlich (0 % auf Sparzinsen an Unverbundene)",
+      "rueckerstattung_quelle": "https://www.skatteetaten.no/en/person/taxes/get-the-right-tax-deduction/foreign/",
+      "qst_reibung": null,
+      "netto_12m_mit_erstattung_pct": 2.78,
+      "netto_12m_ohne_erstattung_pct": 2.78,
+      "staatsrating_sp": "AAA",
+      "staatsrating_moodys": "Aaa",
+      "rating_gruppe": "AAA",
+      "risiko_abschlag_pp": 0.0,
+      "score_mit_erstattung": 2.78,
+      "score_ohne_erstattung": 2.78,
+      "einlagensicherung_betrag_eur": 88000,
+      "sicherungssystem_name": "Bankenes sikringsfond (1.000.000 NOK)",
+      "sicherung_quelle": "https://www.bankenessikringsfond.no/",
+      "land_waehrung": "NOK",
+      "netto_nach_abgeltungssteuer_mit_erstattung_pct": 2.0468,
+      "netto_nach_abgeltungssteuer_ohne_erstattung_pct": 2.0468,
+      "ezb_landesdurchschnitt_pct": null,
+      "ezb_periode": null,
+      "differenz_zu_ezb_pp": null,
+      "stand": "2026-12-16",
+      "stale": false,
+      "vortag_zins_pct": 2.75,
+      "veraenderung_pp": 0.03
+    },
+    {
       "bank": "Renault Bank",
       "produkt": "Tagesgeld",
       "land": "DE",
@@ -6361,8 +6517,8 @@
       "stale": false,
       "flag": "pruefen",
       "flag_grund": "3.80 % liegt 3.26 pp ueber dem EZB-Landesdurchschnitt (0.54 %, 2026-10)",
-      "vortag_zins_pct": 3.75,
-      "veraenderung_pp": 0.05
+      "vortag_zins_pct": 3.8,
+      "veraenderung_pp": 0.0
     },
     {
       "bank": "Distingo Bank",
@@ -6374,8 +6530,8 @@
       "aktionsdauer_monate": 0,
       "nur_neukunden": false,
       "folgezins_pct": 2.81,
-      "mindestanlage": 253.37,
-      "mindestanlage_eur": 253.37,
+      "mindestanlage": 258.47,
+      "mindestanlage_eur": 258.47,
       "hoechstanlage": null,
       "hoechstanlage_eur": null,
       "waehrung": "EUR",
@@ -6454,8 +6610,8 @@
       "differenz_zu_ezb_pp": 2.76,
       "stand": "2026-12-16",
       "stale": false,
-      "vortag_zins_pct": 2.76,
-      "veraenderung_pp": 0.05
+      "vortag_zins_pct": 2.81,
+      "veraenderung_pp": 0.0
     },
     {
       "bank": "Qliro AB",
@@ -6533,6 +6689,73 @@
       "stale": false,
       "vortag_zins_pct": 2.76,
       "veraenderung_pp": 0.0
+    },
+    {
+      "bank": "0TO9",
+      "produkt": "Tagesgeld",
+      "land": "SE",
+      "quell_land": "DE",
+      "zinssatz_pct": 2.75,
+      "zinstyp": "variabel",
+      "aktionsdauer_monate": 0,
+      "nur_neukunden": false,
+      "folgezins_pct": 2.75,
+      "mindestanlage": null,
+      "mindestanlage_eur": null,
+      "hoechstanlage": null,
+      "hoechstanlage_eur": null,
+      "waehrung": "SEK",
+      "waehrungsrisiko": true,
+      "einlagensicherung_land": "SE",
+      "land_quelle": "erkannt",
+      "quellen": [
+        {
+          "id": "weltsparen.de",
+          "url": "https://www.weltsparen.de/tagesgeld/",
+          "typ": "plattform",
+          "extraction_tier": 2,
+          "extraction_method": "css_heuristik",
+          "confidence": 0.5
+        }
+      ],
+      "extraction_tier": 2,
+      "extraction_method": "css_heuristik",
+      "confidence": 0.5,
+      "dedupe_key": "0to9|tagesgeld|SE",
+      "override_key": "0to9|tagesgeld|se",
+      "quellen_anzahl": 1,
+      "brutto_12m_pct": 2.75,
+      "folgezins_geschaetzt": false,
+      "qst_effektiv_mit_erstattung_pct": 0.0,
+      "qst_effektiv_ohne_erstattung_pct": 0.0,
+      "qst_begruendung_mit_erstattung": "Schweden behält auf Zinsen deutscher Anleger nichts ein.",
+      "qst_begruendung_ohne_erstattung": "Schweden behält auf Zinsen deutscher Anleger nichts ein.",
+      "qst_standard_pct": 0.0,
+      "qst_mit_dba_pct": 0.0,
+      "rueckerstattung_aufwand": "keiner",
+      "rueckerstattung_moeglich": false,
+      "rueckerstattung_formular": "Nicht erforderlich (0 % auf Zinsen an Gebietsfremde)",
+      "rueckerstattung_quelle": "https://www.skatteverket.se/privat/ettforetag/skattatabeller.4.html",
+      "qst_reibung": null,
+      "netto_12m_mit_erstattung_pct": 2.75,
+      "netto_12m_ohne_erstattung_pct": 2.75,
+      "staatsrating_sp": "AAA",
+      "staatsrating_moodys": "Aaa",
+      "rating_gruppe": "AAA",
+      "risiko_abschlag_pp": 0.0,
+      "score_mit_erstattung": 2.75,
+      "score_ohne_erstattung": 2.75,
+      "einlagensicherung_betrag_eur": 92000,
+      "sicherungssystem_name": "Riksgälden / Insättningsgarantin (1.050.000 SEK)",
+      "sicherung_quelle": "https://www.riksgalden.se/en/our-operations/deposit-guarantee/",
+      "land_waehrung": "SEK",
+      "netto_nach_abgeltungssteuer_mit_erstattung_pct": 2.0247,
+      "netto_nach_abgeltungssteuer_ohne_erstattung_pct": 2.0247,
+      "ezb_landesdurchschnitt_pct": null,
+      "ezb_periode": null,
+      "differenz_zu_ezb_pp": null,
+      "stand": "2026-12-16",
+      "stale": false
     },
     {
       "bank": "1822direkt",
@@ -6889,91 +7112,6 @@
       "sicherungssystem_name": "Riksgälden / Insättningsgarantin (1.050.000 SEK)",
       "sicherung_quelle": "https://www.riksgalden.se/en/our-operations/deposit-guarantee/",
       "land_waehrung": "SEK",
-      "netto_nach_abgeltungssteuer_mit_erstattung_pct": 2.0247,
-      "netto_nach_abgeltungssteuer_ohne_erstattung_pct": 2.0247,
-      "ezb_landesdurchschnitt_pct": null,
-      "ezb_periode": null,
-      "differenz_zu_ezb_pp": null,
-      "stand": "2026-12-16",
-      "stale": false,
-      "vortag_zins_pct": 2.75,
-      "veraenderung_pp": 0.0
-    },
-    {
-      "bank": "Instabank ASA",
-      "produkt": "Tagesgeld",
-      "land": "NO",
-      "quell_land": "DE",
-      "zinssatz_pct": 2.75,
-      "zinstyp": "variabel",
-      "aktionsdauer_monate": 0,
-      "nur_neukunden": false,
-      "folgezins_pct": 2.75,
-      "mindestanlage": null,
-      "mindestanlage_eur": null,
-      "hoechstanlage": null,
-      "hoechstanlage_eur": null,
-      "waehrung": "NOK",
-      "waehrungsrisiko": true,
-      "einlagensicherung_land": "NO",
-      "land_quelle": "erkannt",
-      "quellen": [
-        {
-          "id": "weltsparen.de",
-          "url": "https://www.weltsparen.de/tagesgeld/",
-          "typ": "plattform",
-          "extraction_tier": 2,
-          "extraction_method": "css_heuristik",
-          "confidence": 0.5
-        },
-        {
-          "id": "tagesgeld.info",
-          "url": "https://www.tagesgeld.info/",
-          "typ": "portal",
-          "extraction_tier": 2,
-          "extraction_method": "css_heuristik",
-          "confidence": 0.5
-        },
-        {
-          "id": "finanztip.de",
-          "url": "https://www.finanztip.de/tagesgeld/",
-          "typ": "portal",
-          "extraction_tier": 2,
-          "extraction_method": "css_heuristik",
-          "confidence": 0.5
-        }
-      ],
-      "extraction_tier": 2,
-      "extraction_method": "css_heuristik",
-      "confidence": 0.5,
-      "dedupe_key": "instabank|tagesgeld|NO",
-      "override_key": "instabank asa|tagesgeld|no",
-      "quellen_anzahl": 3,
-      "brutto_12m_pct": 2.75,
-      "folgezins_geschaetzt": false,
-      "qst_effektiv_mit_erstattung_pct": 0.0,
-      "qst_effektiv_ohne_erstattung_pct": 0.0,
-      "qst_begruendung_mit_erstattung": "Norwegen behält auf Zinsen deutscher Anleger nichts ein.",
-      "qst_begruendung_ohne_erstattung": "Norwegen behält auf Zinsen deutscher Anleger nichts ein.",
-      "qst_standard_pct": 0.0,
-      "qst_mit_dba_pct": 0.0,
-      "rueckerstattung_aufwand": "keiner",
-      "rueckerstattung_moeglich": false,
-      "rueckerstattung_formular": "Nicht erforderlich (0 % auf Sparzinsen an Unverbundene)",
-      "rueckerstattung_quelle": "https://www.skatteetaten.no/en/person/taxes/get-the-right-tax-deduction/foreign/",
-      "qst_reibung": null,
-      "netto_12m_mit_erstattung_pct": 2.75,
-      "netto_12m_ohne_erstattung_pct": 2.75,
-      "staatsrating_sp": "AAA",
-      "staatsrating_moodys": "Aaa",
-      "rating_gruppe": "AAA",
-      "risiko_abschlag_pp": 0.0,
-      "score_mit_erstattung": 2.75,
-      "score_ohne_erstattung": 2.75,
-      "einlagensicherung_betrag_eur": 88000,
-      "sicherungssystem_name": "Bankenes sikringsfond (1.000.000 NOK)",
-      "sicherung_quelle": "https://www.bankenessikringsfond.no/",
-      "land_waehrung": "NOK",
       "netto_nach_abgeltungssteuer_mit_erstattung_pct": 2.0247,
       "netto_nach_abgeltungssteuer_ohne_erstattung_pct": 2.0247,
       "ezb_landesdurchschnitt_pct": null,
@@ -7609,92 +7747,6 @@
       "stand": "2026-12-16",
       "stale": false,
       "vortag_zins_pct": 2.65,
-      "veraenderung_pp": 0.0
-    },
-    {
-      "bank": "Ford Money",
-      "produkt": "Tagesgeld",
-      "land": "DE",
-      "quell_land": "DE",
-      "zinssatz_pct": 3.75,
-      "zinstyp": "aktion",
-      "aktionsdauer_monate": 3,
-      "nur_neukunden": true,
-      "folgezins_pct": 2.25,
-      "mindestanlage": null,
-      "mindestanlage_eur": null,
-      "hoechstanlage": null,
-      "hoechstanlage_eur": null,
-      "waehrung": "EUR",
-      "waehrungsrisiko": false,
-      "einlagensicherung_land": "DE",
-      "land_quelle": "quellenland_angenommen",
-      "quellen": [
-        {
-          "id": "finanzfluss.de",
-          "url": "https://www.finanzfluss.de/vergleich/tagesgeld/",
-          "typ": "portal",
-          "extraction_tier": 2,
-          "extraction_method": "css_heuristik",
-          "confidence": 0.5
-        },
-        {
-          "id": "tagesgeldvergleich.com",
-          "url": "https://www.tagesgeldvergleich.com/",
-          "typ": "portal",
-          "extraction_tier": 2,
-          "extraction_method": "css_heuristik",
-          "confidence": 0.5
-        }
-      ],
-      "extraction_tier": 2,
-      "extraction_method": "css_heuristik",
-      "confidence": 0.5,
-      "dedupe_key": "ford money|tagesgeld|DE",
-      "override_key": "ford money|tagesgeld|de",
-      "quellen_abweichung": [
-        {
-          "quelle": "tagesgeldvergleich.com",
-          "zinssatz_pct": 2.91,
-          "differenz_pp": 0.84
-        }
-      ],
-      "quellen_anzahl": 2,
-      "brutto_12m_pct": 2.625,
-      "folgezins_geschaetzt": false,
-      "qst_effektiv_mit_erstattung_pct": 0.0,
-      "qst_effektiv_ohne_erstattung_pct": 0.0,
-      "qst_begruendung_mit_erstattung": "Eine deutsche Bank behält keine ausländische Steuer ein. Die deutsche Abgeltungssteuer trifft alle Anbieter gleich und bleibt deshalb aus der Bewertung heraus.",
-      "qst_begruendung_ohne_erstattung": "Eine deutsche Bank behält keine ausländische Steuer ein. Die deutsche Abgeltungssteuer trifft alle Anbieter gleich und bleibt deshalb aus der Bewertung heraus.",
-      "qst_standard_pct": 25.0,
-      "qst_mit_dba_pct": 25.0,
-      "rueckerstattung_aufwand": "keiner",
-      "rueckerstattung_moeglich": false,
-      "rueckerstattung_formular": "Freistellungsauftrag / NV-Bescheinigung (Inlandsfall)",
-      "rueckerstattung_quelle": "https://www.bzst.de/DE/Privatpersonen/Kapitalertraege/kapitalertraege_node.html",
-      "qst_reibung": null,
-      "netto_12m_mit_erstattung_pct": 2.625,
-      "netto_12m_ohne_erstattung_pct": 2.625,
-      "staatsrating_sp": "AAA",
-      "staatsrating_moodys": "Aaa",
-      "rating_gruppe": "AAA",
-      "risiko_abschlag_pp": 0.0,
-      "score_mit_erstattung": 2.625,
-      "score_ohne_erstattung": 2.625,
-      "einlagensicherung_betrag_eur": 100000,
-      "sicherungssystem_name": "Entschädigungseinrichtung deutscher Banken GmbH (EdB)",
-      "sicherung_quelle": "https://www.edb-banken.de/",
-      "land_waehrung": "EUR",
-      "netto_nach_abgeltungssteuer_mit_erstattung_pct": 1.9327,
-      "netto_nach_abgeltungssteuer_ohne_erstattung_pct": 1.9327,
-      "ezb_landesdurchschnitt_pct": 0.54,
-      "ezb_periode": "2026-10",
-      "differenz_zu_ezb_pp": 3.21,
-      "stand": "2026-12-16",
-      "stale": false,
-      "flag": "pruefen",
-      "flag_grund": "3.75 % liegt 3.21 pp ueber dem EZB-Landesdurchschnitt (0.54 %, 2026-10)",
-      "vortag_zins_pct": 3.75,
       "veraenderung_pp": 0.0
     },
     {
@@ -8557,8 +8609,8 @@
       "differenz_zu_ezb_pp": 2.4,
       "stand": "2026-12-16",
       "stale": false,
-      "vortag_zins_pct": 2.51,
-      "veraenderung_pp": 0.04
+      "vortag_zins_pct": 2.55,
+      "veraenderung_pp": 0.0
     },
     {
       "bank": "Inbank",
@@ -10766,7 +10818,7 @@
       "zinssatz_pct": 3.75,
       "zinstyp": "aktion",
       "aktionsdauer_monate": 6,
-      "nur_neukunden": false,
+      "nur_neukunden": true,
       "folgezins_pct": 0.75,
       "mindestanlage": null,
       "mindestanlage_eur": null,
@@ -10784,6 +10836,14 @@
           "extraction_tier": 2,
           "extraction_method": "css_heuristik",
           "confidence": 0.5
+        },
+        {
+          "id": "finanzfluss.de",
+          "url": "https://www.finanzfluss.de/vergleich/tagesgeld/",
+          "typ": "portal",
+          "extraction_tier": 2,
+          "extraction_method": "css_heuristik",
+          "confidence": 0.5
         }
       ],
       "extraction_tier": 2,
@@ -10791,7 +10851,7 @@
       "confidence": 0.5,
       "dedupe_key": "postbank|tagesgeld|DE",
       "override_key": "postbank|tagesgeld|de",
-      "quellen_anzahl": 1,
+      "quellen_anzahl": 2,
       "brutto_12m_pct": 2.25,
       "folgezins_geschaetzt": false,
       "qst_effektiv_mit_erstattung_pct": 0.0,
@@ -10822,14 +10882,12 @@
       "ezb_landesdurchschnitt_pct": 0.54,
       "ezb_periode": "2026-10",
       "differenz_zu_ezb_pp": 3.21,
-      "stand": "2026-12-13",
-      "stale": true,
+      "stand": "2026-12-16",
+      "stale": false,
       "flag": "pruefen",
       "flag_grund": "3.75 % liegt 3.21 pp ueber dem EZB-Landesdurchschnitt (0.54 %, 2026-10)",
       "vortag_zins_pct": 3.75,
-      "veraenderung_pp": 0.0,
-      "stale_seit": "2026-12-13",
-      "stale_grund": "In diesem Lauf nicht mehr gefunden"
+      "veraenderung_pp": 0.0
     },
     {
       "bank": "EuroExtra",
@@ -11357,8 +11415,8 @@
       "stale": false,
       "flag": "pruefen",
       "flag_grund": "4.01 % liegt 3.47 pp ueber dem EZB-Landesdurchschnitt (0.54 %, 2026-10)",
-      "vortag_zins_pct": 3.95,
-      "veraenderung_pp": 0.06
+      "vortag_zins_pct": 4.01,
+      "veraenderung_pp": 0.0
     },
     {
       "bank": "Argenta",
@@ -11426,8 +11484,8 @@
       "differenz_zu_ezb_pp": 1.85,
       "stand": "2026-12-16",
       "stale": false,
-      "vortag_zins_pct": 1.9,
-      "veraenderung_pp": 0.1
+      "vortag_zins_pct": 2.0,
+      "veraenderung_pp": 0.0
     },
     {
       "bank": "xtb",
@@ -11544,6 +11602,14 @@
           "confidence": 0.5
         },
         {
+          "id": "finanzfluss.de",
+          "url": "https://www.finanzfluss.de/vergleich/tagesgeld/",
+          "typ": "portal",
+          "extraction_tier": 2,
+          "extraction_method": "css_heuristik",
+          "confidence": 0.5
+        },
+        {
           "id": "finanztip.de",
           "url": "https://www.finanztip.de/tagesgeld/",
           "typ": "portal",
@@ -11574,7 +11640,7 @@
           "differenz_pp": 2.15
         }
       ],
-      "quellen_anzahl": 4,
+      "quellen_anzahl": 5,
       "brutto_12m_pct": 1.85,
       "folgezins_geschaetzt": false,
       "qst_effektiv_mit_erstattung_pct": 0.0,
@@ -12845,8 +12911,8 @@
       "aktionsdauer_monate": 0,
       "nur_neukunden": false,
       "folgezins_pct": 1.61,
-      "mindestanlage": 169.79,
-      "mindestanlage_eur": 169.79,
+      "mindestanlage": 171.26,
+      "mindestanlage_eur": 171.26,
       "hoechstanlage": null,
       "hoechstanlage_eur": null,
       "waehrung": "EUR",
