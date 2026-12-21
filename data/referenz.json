@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-20T11:42:37+00:00",
+  "stand": "2026-12-21T14:23:14+00:00",
   "quelle": "European Central Bank Data Portal (data-api.ecb.europa.eu) und eurofxref",
   "lizenz_hinweis": "EZB-Daten sind frei nutzbar mit Quellenangabe.",
   "ezb_mir": {
@@ -68,16 +68,12 @@
     }
   },
   "estr": {
-    "aktuell_pct": 2.443,
-    "datum": "2026-12-17",
-    "veraenderung_30t_pp": 0.001,
+    "aktuell_pct": 2.447,
+    "datum": "2026-12-18",
+    "veraenderung_30t_pp": 0.004,
     "trend": "stabil",
     "serie": "EST.B.EU000A2X2A25.WT",
     "reihe": [
-      {
-        "datum": "2026-09-25",
-        "wert_pct": 2.44
-      },
       {
         "datum": "2026-09-28",
         "wert_pct": 2.44
@@ -313,6 +309,10 @@
       {
         "datum": "2026-12-17",
         "wert_pct": 2.443
+      },
+      {
+        "datum": "2026-12-18",
+        "wert_pct": 2.447
       }
     ]
   },
