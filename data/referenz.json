@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-23T13:11:58+00:00",
+  "stand": "2026-12-24T13:21:06+00:00",
   "quelle": "European Central Bank Data Portal (data-api.ecb.europa.eu) und eurofxref",
   "lizenz_hinweis": "EZB-Daten sind frei nutzbar mit Quellenangabe.",
   "ezb_mir": {
@@ -68,267 +68,24 @@
     }
   },
   "estr": {
-    "aktuell_pct": 2.446,
-    "datum": "2026-12-22",
-    "veraenderung_30t_pp": 0.004,
-    "trend": "stabil",
-    "serie": "EST.B.EU000A2X2A25.WT",
-    "reihe": [
-      {
-        "datum": "2026-09-30",
-        "wert_pct": 2.437
-      },
-      {
-        "datum": "2026-10-01",
-        "wert_pct": 2.442
-      },
-      {
-        "datum": "2026-10-02",
-        "wert_pct": 2.44
-      },
-      {
-        "datum": "2026-10-05",
-        "wert_pct": 2.438
-      },
-      {
-        "datum": "2026-10-06",
-        "wert_pct": 2.439
-      },
-      {
-        "datum": "2026-10-07",
-        "wert_pct": 2.439
-      },
-      {
-        "datum": "2026-10-08",
-        "wert_pct": 2.439
-      },
-      {
-        "datum": "2026-10-09",
-        "wert_pct": 2.437
-      },
-      {
-        "datum": "2026-10-12",
-        "wert_pct": 2.439
-      },
-      {
-        "datum": "2026-10-13",
-        "wert_pct": 2.439
-      },
-      {
-        "datum": "2026-10-14",
-        "wert_pct": 2.44
-      },
-      {
-        "datum": "2026-10-15",
-        "wert_pct": 2.44
-      },
-      {
-        "datum": "2026-10-16",
-        "wert_pct": 2.441
-      },
-      {
-        "datum": "2026-10-19",
-        "wert_pct": 2.441
-      },
-      {
-        "datum": "2026-10-20",
-        "wert_pct": 2.44
-      },
-      {
-        "datum": "2026-10-21",
-        "wert_pct": 2.44
-      },
-      {
-        "datum": "2026-10-22",
-        "wert_pct": 2.442
-      },
-      {
-        "datum": "2026-10-23",
-        "wert_pct": 2.442
-      },
-      {
-        "datum": "2026-10-26",
-        "wert_pct": 2.441
-      },
-      {
-        "datum": "2026-10-27",
-        "wert_pct": 2.44
-      },
-      {
-        "datum": "2026-10-28",
-        "wert_pct": 2.439
-      },
-      {
-        "datum": "2026-10-29",
-        "wert_pct": 2.439
-      },
-      {
-        "datum": "2026-10-30",
-        "wert_pct": 2.44
-      },
-      {
-        "datum": "2026-11-02",
-        "wert_pct": 2.441
-      },
-      {
-        "datum": "2026-11-03",
-        "wert_pct": 2.445
-      },
-      {
-        "datum": "2026-11-04",
-        "wert_pct": 2.442
-      },
-      {
-        "datum": "2026-11-05",
-        "wert_pct": 2.442
-      },
-      {
-        "datum": "2026-11-06",
-        "wert_pct": 2.443
-      },
-      {
-        "datum": "2026-11-09",
-        "wert_pct": 2.442
-      },
-      {
-        "datum": "2026-11-10",
-        "wert_pct": 2.442
-      },
-      {
-        "datum": "2026-11-11",
-        "wert_pct": 2.439
-      },
-      {
-        "datum": "2026-11-12",
-        "wert_pct": 2.443
-      },
-      {
-        "datum": "2026-11-13",
-        "wert_pct": 2.437
-      },
-      {
-        "datum": "2026-11-16",
-        "wert_pct": 2.44
-      },
-      {
-        "datum": "2026-11-17",
-        "wert_pct": 2.441
-      },
-      {
-        "datum": "2026-11-18",
-        "wert_pct": 2.442
-      },
-      {
-        "datum": "2026-11-19",
-        "wert_pct": 2.441
-      },
-      {
-        "datum": "2026-11-20",
-        "wert_pct": 2.444
-      },
-      {
-        "datum": "2026-11-23",
-        "wert_pct": 2.443
-      },
-      {
-        "datum": "2026-11-24",
-        "wert_pct": 2.444
-      },
-      {
-        "datum": "2026-11-25",
-        "wert_pct": 2.444
-      },
-      {
-        "datum": "2026-11-26",
-        "wert_pct": 2.445
-      },
-      {
-        "datum": "2026-11-27",
-        "wert_pct": 2.443
-      },
-      {
-        "datum": "2026-11-30",
-        "wert_pct": 2.445
-      },
-      {
-        "datum": "2026-12-01",
-        "wert_pct": 2.444
-      },
-      {
-        "datum": "2026-12-02",
-        "wert_pct": 2.444
-      },
-      {
-        "datum": "2026-12-03",
-        "wert_pct": 2.445
-      },
-      {
-        "datum": "2026-12-04",
-        "wert_pct": 2.445
-      },
-      {
-        "datum": "2026-12-07",
-        "wert_pct": 2.445
-      },
-      {
-        "datum": "2026-12-08",
-        "wert_pct": 2.446
-      },
-      {
-        "datum": "2026-12-09",
-        "wert_pct": 2.444
-      },
-      {
-        "datum": "2026-12-10",
-        "wert_pct": 2.443
-      },
-      {
-        "datum": "2026-12-11",
-        "wert_pct": 2.442
-      },
-      {
-        "datum": "2026-12-14",
-        "wert_pct": 2.443
-      },
-      {
-        "datum": "2026-12-15",
-        "wert_pct": 2.443
-      },
-      {
-        "datum": "2026-12-16",
-        "wert_pct": 2.443
-      },
-      {
-        "datum": "2026-12-17",
-        "wert_pct": 2.443
-      },
-      {
-        "datum": "2026-12-18",
-        "wert_pct": 2.447
-      },
-      {
-        "datum": "2026-12-21",
-        "wert_pct": 2.445
-      },
-      {
-        "datum": "2026-12-22",
-        "wert_pct": 2.446
-      }
-    ]
+    "aktuell_pct": null,
+    "datum": null,
+    "reihe": [],
+    "trend": "unbekannt"
   },
   "fx": {
-    "datum": "2026-12-22",
+    "datum": "2026-12-23",
     "kurse": {
-      "CZK": 24.435,
-      "DKK": 7.4757,
-      "GBP": 0.83609,
-      "HUF": 366.55,
-      "PLN": 4.4338,
-      "RON": 5.349,
-      "SEK": 11.2555,
-      "CHF": 0.9247,
-      "ISK": 136.0,
-      "NOK": 10.609,
+      "CZK": 24.47,
+      "DKK": 7.4756,
+      "GBP": 0.8367,
+      "HUF": 366.83,
+      "PLN": 4.4325,
+      "RON": 5.3489,
+      "SEK": 11.2235,
+      "CHF": 0.9249,
+      "ISK": 135.8,
+      "NOK": 10.625,
       "EUR": 1.0
     },
     "quelle": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
