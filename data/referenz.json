@@ -1,54 +1,12 @@
 {
-  "stand": "2026-12-24T13:21:06+00:00",
+  "stand": "2026-12-25T13:21:07+00:00",
   "quelle": "European Central Bank Data Portal (data-api.ecb.europa.eu) und eurofxref",
   "lizenz_hinweis": "EZB-Daten sind frei nutzbar mit Quellenangabe.",
   "ezb_mir": {
-    "AT": {
-      "wert_pct": 0.5,
-      "periode": "2026-10",
-      "serie": "MIR.M.AT.B.L21.A.R.A.2250.EUR.N",
-      "titel": "Bank interest rates on overnight deposits from households",
-      "status": "A"
-    },
-    "DE": {
-      "wert_pct": 0.54,
-      "periode": "2026-10",
-      "serie": "MIR.M.DE.B.L21.A.R.A.2250.EUR.N",
-      "titel": "Bank interest rates on overnight deposits from households",
-      "status": "P"
-    },
-    "ES": {
-      "wert_pct": 0.17,
-      "periode": "2026-10",
-      "serie": "MIR.M.ES.B.L21.A.R.A.2250.EUR.N",
-      "titel": "Bank interest rates on overnight deposits from households",
-      "status": "P"
-    },
-    "FR": {
-      "wert_pct": 0.05,
-      "periode": "2026-10",
-      "serie": "MIR.M.FR.B.L21.A.R.A.2250.EUR.N",
-      "titel": "Bank interest rates on overnight deposits from households",
-      "status": "P"
-    },
     "IE": {
       "wert_pct": 0.23,
       "periode": "2026-10",
       "serie": "MIR.M.IE.B.L21.A.R.A.2250.EUR.N",
-      "titel": "Bank interest rates on overnight deposits from households",
-      "status": "A"
-    },
-    "IT": {
-      "wert_pct": 0.26,
-      "periode": "2026-10",
-      "serie": "MIR.M.IT.B.L21.A.R.A.2250.EUR.N",
-      "titel": "Bank interest rates on overnight deposits from households",
-      "status": "P"
-    },
-    "NL": {
-      "wert_pct": 0.15,
-      "periode": "2026-10",
-      "serie": "MIR.M.NL.B.L21.A.R.A.2250.EUR.N",
       "titel": "Bank interest rates on overnight deposits from households",
       "status": "A"
     },
@@ -68,24 +26,267 @@
     }
   },
   "estr": {
-    "aktuell_pct": null,
-    "datum": null,
-    "reihe": [],
-    "trend": "unbekannt"
+    "aktuell_pct": 2.697,
+    "datum": "2026-12-23",
+    "veraenderung_30t_pp": 0.258,
+    "trend": "steigend",
+    "serie": "EST.B.EU000A2X2A25.WT",
+    "reihe": [
+      {
+        "datum": "2026-10-01",
+        "wert_pct": 2.442
+      },
+      {
+        "datum": "2026-10-02",
+        "wert_pct": 2.44
+      },
+      {
+        "datum": "2026-10-05",
+        "wert_pct": 2.438
+      },
+      {
+        "datum": "2026-10-06",
+        "wert_pct": 2.439
+      },
+      {
+        "datum": "2026-10-07",
+        "wert_pct": 2.439
+      },
+      {
+        "datum": "2026-10-08",
+        "wert_pct": 2.439
+      },
+      {
+        "datum": "2026-10-09",
+        "wert_pct": 2.437
+      },
+      {
+        "datum": "2026-10-12",
+        "wert_pct": 2.439
+      },
+      {
+        "datum": "2026-10-13",
+        "wert_pct": 2.439
+      },
+      {
+        "datum": "2026-10-14",
+        "wert_pct": 2.44
+      },
+      {
+        "datum": "2026-10-15",
+        "wert_pct": 2.44
+      },
+      {
+        "datum": "2026-10-16",
+        "wert_pct": 2.441
+      },
+      {
+        "datum": "2026-10-19",
+        "wert_pct": 2.441
+      },
+      {
+        "datum": "2026-10-20",
+        "wert_pct": 2.44
+      },
+      {
+        "datum": "2026-10-21",
+        "wert_pct": 2.44
+      },
+      {
+        "datum": "2026-10-22",
+        "wert_pct": 2.442
+      },
+      {
+        "datum": "2026-10-23",
+        "wert_pct": 2.442
+      },
+      {
+        "datum": "2026-10-26",
+        "wert_pct": 2.441
+      },
+      {
+        "datum": "2026-10-27",
+        "wert_pct": 2.44
+      },
+      {
+        "datum": "2026-10-28",
+        "wert_pct": 2.439
+      },
+      {
+        "datum": "2026-10-29",
+        "wert_pct": 2.439
+      },
+      {
+        "datum": "2026-10-30",
+        "wert_pct": 2.44
+      },
+      {
+        "datum": "2026-11-02",
+        "wert_pct": 2.441
+      },
+      {
+        "datum": "2026-11-03",
+        "wert_pct": 2.445
+      },
+      {
+        "datum": "2026-11-04",
+        "wert_pct": 2.442
+      },
+      {
+        "datum": "2026-11-05",
+        "wert_pct": 2.442
+      },
+      {
+        "datum": "2026-11-06",
+        "wert_pct": 2.443
+      },
+      {
+        "datum": "2026-11-09",
+        "wert_pct": 2.442
+      },
+      {
+        "datum": "2026-11-10",
+        "wert_pct": 2.442
+      },
+      {
+        "datum": "2026-11-11",
+        "wert_pct": 2.439
+      },
+      {
+        "datum": "2026-11-12",
+        "wert_pct": 2.443
+      },
+      {
+        "datum": "2026-11-13",
+        "wert_pct": 2.437
+      },
+      {
+        "datum": "2026-11-16",
+        "wert_pct": 2.44
+      },
+      {
+        "datum": "2026-11-17",
+        "wert_pct": 2.441
+      },
+      {
+        "datum": "2026-11-18",
+        "wert_pct": 2.442
+      },
+      {
+        "datum": "2026-11-19",
+        "wert_pct": 2.441
+      },
+      {
+        "datum": "2026-11-20",
+        "wert_pct": 2.444
+      },
+      {
+        "datum": "2026-11-23",
+        "wert_pct": 2.443
+      },
+      {
+        "datum": "2026-11-24",
+        "wert_pct": 2.444
+      },
+      {
+        "datum": "2026-11-25",
+        "wert_pct": 2.444
+      },
+      {
+        "datum": "2026-11-26",
+        "wert_pct": 2.445
+      },
+      {
+        "datum": "2026-11-27",
+        "wert_pct": 2.443
+      },
+      {
+        "datum": "2026-11-30",
+        "wert_pct": 2.445
+      },
+      {
+        "datum": "2026-12-01",
+        "wert_pct": 2.444
+      },
+      {
+        "datum": "2026-12-02",
+        "wert_pct": 2.444
+      },
+      {
+        "datum": "2026-12-03",
+        "wert_pct": 2.445
+      },
+      {
+        "datum": "2026-12-04",
+        "wert_pct": 2.445
+      },
+      {
+        "datum": "2026-12-07",
+        "wert_pct": 2.445
+      },
+      {
+        "datum": "2026-12-08",
+        "wert_pct": 2.446
+      },
+      {
+        "datum": "2026-12-09",
+        "wert_pct": 2.444
+      },
+      {
+        "datum": "2026-12-10",
+        "wert_pct": 2.443
+      },
+      {
+        "datum": "2026-12-11",
+        "wert_pct": 2.442
+      },
+      {
+        "datum": "2026-12-14",
+        "wert_pct": 2.443
+      },
+      {
+        "datum": "2026-12-15",
+        "wert_pct": 2.443
+      },
+      {
+        "datum": "2026-12-16",
+        "wert_pct": 2.443
+      },
+      {
+        "datum": "2026-12-17",
+        "wert_pct": 2.443
+      },
+      {
+        "datum": "2026-12-18",
+        "wert_pct": 2.447
+      },
+      {
+        "datum": "2026-12-21",
+        "wert_pct": 2.445
+      },
+      {
+        "datum": "2026-12-22",
+        "wert_pct": 2.446
+      },
+      {
+        "datum": "2026-12-23",
+        "wert_pct": 2.697
+      }
+    ]
   },
   "fx": {
-    "datum": "2026-12-23",
+    "datum": "2026-12-24",
     "kurse": {
-      "CZK": 24.47,
-      "DKK": 7.4756,
-      "GBP": 0.8367,
-      "HUF": 366.83,
-      "PLN": 4.4325,
+      "CZK": 24.493,
+      "DKK": 7.4748,
+      "GBP": 0.83718,
+      "HUF": 365.58,
+      "PLN": 4.4243,
       "RON": 5.3489,
-      "SEK": 11.2235,
+      "SEK": 11.238,
       "CHF": 0.9249,
       "ISK": 135.8,
-      "NOK": 10.625,
+      "NOK": 10.664,
       "EUR": 1.0
     },
     "quelle": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
