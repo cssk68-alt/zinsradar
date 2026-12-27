@@ -1,6 +1,6 @@
-# Lauf-Report 2026-12-26
+# Lauf-Report 2026-12-27
 
-Erstellt: 2026-12-26T12:33:26+00:00
+Erstellt: 2026-12-27T12:46:41+00:00
 
 ## Zusammenfassung
 
@@ -13,8 +13,8 @@ Erstellt: 2026-12-26T12:33:26+00:00
 | Rohtreffer | 336 |
 | Angebote nach Dedupe | 205 |
 | Angebote im Ergebnis | 205 |
-| davon stale | 23 |
-| Laufzeit (s) | 130.8 |
+| davon stale | 22 |
+| Laufzeit (s) | 154.0 |
 
 ### Extraktionsstufen
 
@@ -61,11 +61,10 @@ Erstellt: 2026-12-26T12:33:26+00:00
 Uebernommene Vortagseintraege durchlaufen dieselben Qualitaetsfilter
 wie frische Treffer. Was dabei aufgefallen ist:
 
-* Land-Dopplungen im Altbestand aufgeloest: 2 Eintraege verschmolzen
+* Land-Dopplungen im Altbestand aufgeloest: 3 Eintraege verschmolzen
 
-## Sprung zum Vortag groesser als erlaubt - Vortagswert behalten (2)
+## Sprung zum Vortag groesser als erlaubt - Vortagswert behalten (1)
 
-- **BITCOIN** (PL): 0.44 % -> 4.55 % (+4.11 pp) [Quelle: bankier.pl]
 - **ROPA** (PL): 2.59 % -> 0.52 % (-2.07 pp) [Quelle: bankier.pl]
 
 ## Weit ueber EZB-Landesdurchschnitt - Flag 'pruefen' (35)
@@ -108,38 +107,32 @@ wie frische Treffer. Was dabei aufgefallen ist:
 
 ## Heute nicht gefunden - als stale behalten (21)
 
-- **Aż 7 kont oszczędnościowych daje** (PL), stale seit 2026-12-15 (11 Tage)
-- **Hamburg Direct Bank** (DE), stale seit 2026-12-15 (11 Tage)
-- **Northmill Bank 2,70** (SE), stale seit 2026-12-24 (2 Tage)
-- **Northmill Bank 2,60** (SE), stale seit 2026-12-17 (9 Tage)
-- **Ikano Bank** (SE), stale seit 2026-12-18 (8 Tage)
-- **Aros Kapital 2,25** (SE), stale seit 2026-12-13 (13 Tage)
-- **Resurs Bank 2,35** (SE), stale seit 2026-12-20 (6 Tage)
-- **Serafim Finans** (SE), stale seit 2026-12-23 (3 Tage)
-- **Coeli** (SE), stale seit 2026-12-18 (8 Tage)
-- **bunq Free** (NL), stale seit 2026-12-17 (9 Tage)
-- **Plus** (SE), stale seit 2026-12-19 (7 Tage)
-- **0TO9** (SE), stale seit 2026-12-17 (9 Tage)
-- **Creditplus Bank** (DE), stale seit 2026-12-16 (10 Tage)
-- **NIBC Weltsparwochen** (DE), stale seit 2026-12-18 (8 Tage)
-- **Avida** (SE), stale seit 2026-12-17 (9 Tage)
-- **Banca Sistema** (IT), stale seit 2026-12-22 (4 Tage)
-- **LEP (Livret d’Épargne Populaire)** (FR), stale seit 2026-12-23 (3 Tage)
-- **LEP (sous conditions de revenus)** (FR), stale seit 2026-12-23 (3 Tage)
-- **Hypovereinsbank** (DE), stale seit 2026-12-15 (11 Tage)
-- **Livret Jeune ≥** (FR), stale seit 2026-12-23 (3 Tage)
-- **Postbank** (DE), stale seit 2026-12-21 (5 Tage)
+- **Aż 7 kont oszczędnościowych daje** (PL), stale seit 2026-12-15 (12 Tage)
+- **Hamburg Direct Bank** (DE), stale seit 2026-12-15 (12 Tage)
+- **Northmill Bank 2,70** (SE), stale seit 2026-12-24 (3 Tage)
+- **Northmill Bank 2,60** (SE), stale seit 2026-12-17 (10 Tage)
+- **Ikano Bank** (SE), stale seit 2026-12-18 (9 Tage)
+- **Aros Kapital 2,25** (SE), stale seit 2026-12-13 (14 Tage)
+- **Resurs Bank** (SE), stale seit 2026-12-26 (1 Tage)
+- **Serafim Finans** (SE), stale seit 2026-12-23 (4 Tage)
+- **Coeli** (SE), stale seit 2026-12-18 (9 Tage)
+- **bunq Free** (NL), stale seit 2026-12-17 (10 Tage)
+- **Plus** (SE), stale seit 2026-12-19 (8 Tage)
+- **0TO9** (SE), stale seit 2026-12-17 (10 Tage)
+- **Creditplus Bank** (DE), stale seit 2026-12-16 (11 Tage)
+- **NIBC Weltsparwochen** (DE), stale seit 2026-12-18 (9 Tage)
+- **Avida** (SE), stale seit 2026-12-17 (10 Tage)
+- **Banca Sistema** (IT), stale seit 2026-12-22 (5 Tage)
+- **LEP (Livret d’Épargne Populaire)** (FR), stale seit 2026-12-23 (4 Tage)
+- **LEP (sous conditions de revenus)** (FR), stale seit 2026-12-23 (4 Tage)
+- **Hypovereinsbank** (DE), stale seit 2026-12-15 (12 Tage)
+- **Livret Jeune ≥** (FR), stale seit 2026-12-23 (4 Tage)
+- **Postbank** (DE), stale seit 2026-12-21 (6 Tage)
 
-## Zu lange stale - entfernt (2)
-
-- **Klarna**
-- **Nordax Bank**
-
-## Neu hinzugekommen (4)
+## Neu hinzugekommen (3)
 
 - **Banca Sistema** (NL): 2.8 %
-- **Nordax Bank** (NL): 2.55 %
-- **Klarna** (NL): 2.2 %
+- **Resurs Bank** (NL): 2.47 %
 - **Ikano Bank** (DE): 3.91 %
 
 ---
