@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-31T13:57:23+00:00",
+  "stand": "2027-01-01T14:35:04+00:00",
   "quelle": "European Central Bank Data Portal (data-api.ecb.europa.eu) und eurofxref",
   "lizenz_hinweis": "EZB-Daten sind frei nutzbar mit Quellenangabe.",
   "ezb_mir": {
@@ -317,18 +317,18 @@
     ]
   },
   "fx": {
-    "datum": "2026-12-30",
+    "datum": "2026-12-31",
     "kurse": {
-      "CZK": 24.489,
-      "DKK": 7.4758,
-      "GBP": 0.83448,
-      "HUF": 363.48,
-      "PLN": 4.4395,
-      "RON": 5.3497,
-      "SEK": 11.2325,
-      "CHF": 0.921,
-      "ISK": 135.2,
-      "NOK": 10.6225,
+      "CZK": 24.504,
+      "DKK": 7.4757,
+      "GBP": 0.833,
+      "HUF": 364.45,
+      "PLN": 4.4463,
+      "RON": 5.349,
+      "SEK": 11.2275,
+      "CHF": 0.9209,
+      "ISK": 135.0,
+      "NOK": 10.593,
       "EUR": 1.0
     },
     "quelle": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
